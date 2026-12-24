@@ -29,6 +29,7 @@ console.log('PASS: stale callbacks are ignored; missing audio stops without fals
 
 const loopContext = { S: {isReadingAll:false,isLooping:false,readingIndex:-1,sutra:0}, speakGen:0,
  SUTRA_DATABASE:[{id:'a',verses:[{text:'a1'},{text:'a2'}]}], calls:[], timers:[], button:{},
+ reciter:{pause(){},play(){return Promise.resolve();}},
  $:()=>loopContext.button, markLastRead(){},highlight(){},prefetchVerse(){},
  stopSpeech(){loopContext.speakGen++;loopContext.S.isReadingAll=false;loopContext.S.isLooping=false;},
  speak(text,done,meta){loopContext.calls.push({text,done,meta});}, setTimeout(fn){loopContext.timers.push(fn);}
@@ -36,11 +37,19 @@ const loopContext = { S: {isReadingAll:false,isLooping:false,readingIndex:-1,sut
 vm.createContext(loopContext);vm.runInContext(source('loopAll','hitMuyu'),loopContext);
 loopContext.loopAll();
 assert.equal(loopContext.calls[0].text,'a1');
-loopContext.calls[0].done();loopContext.timers[0]();
+loopContext.calls[0].done();
+loopContext.loopAll(); // Paused in the gap after the first track.
+loopContext.timers[0]();
+assert.equal(loopContext.calls.length,1,'paused playback must not advance');
+loopContext.loopAll();
+loopContext.timers[0]();
+assert.equal(loopContext.calls.length,2,'resuming and a stale timer must not play the track twice');
 assert.equal(loopContext.calls[1].text,'a2');
 loopContext.calls[1].done();loopContext.timers[1]();
-loopContext.timers[2]();
 assert.equal(loopContext.calls[2].text,'a1','the selected sutra restarts after its final verse');
 loopContext.loopAll();
-assert.equal(loopContext.S.isLooping,false,'second click pauses the loop');
+assert.equal(loopContext.S.paused,true,'second click pauses the loop');
+loopContext.loopAll();
+assert.equal(loopContext.S.paused,false);
+assert.equal(loopContext.calls.length,3,'resuming playback preserves the current track');
 console.log('PASS: loop playback restarts after the final verse and pauses on second click.');

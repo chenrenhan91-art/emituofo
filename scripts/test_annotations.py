@@ -29,7 +29,7 @@ class AnnotationCoverage(unittest.TestCase):
   self.assertEqual([len(s['verses']) for s in corpus if s['id'] in ('ksitigarbha_sutra','lotus_sutra')],[216,871])
   for s in corpus:
    self.assertTrue(all(v['meaning'].strip() for v in s['verses']),s['id'])
-  standalone={v['textHash']:v['meaning'] for v in corpus[3]['verses']}
+  standalone={v['textHash']:v['meaning'] for v in next(s for s in corpus if s['id']=='pumen_pin')['verses']}
   lotus=next(s for s in corpus if s['id']=='lotus_sutra')
   chapter=lotus['chapters'][24]
   for v in lotus['verses'][chapter['start']:chapter['end']]:

@@ -2,7 +2,7 @@
   {
     "id": "heart_sutra",
     "title": "般若波罗蜜多心经",
-    "shortTitle": "心经",
+    "shortTitle": "观音心经",
     "translator": "唐·玄奘译",
     "category": "完整经文",
     "source": "https://cbetaonline.dila.edu.tw/zh/T08n0251",
@@ -78,6 +78,451 @@
       {
         "title": "CBETA 经文底本",
         "url": "https://cbetaonline.dila.edu.tw/zh/T08n0251"
+      }
+    ]
+  },
+  {
+    "id": "beidou",
+    "title": "太上玄灵北斗本命延生真经",
+    "shortTitle": "北斗经",
+    "translator": "道教",
+    "category": "正统道藏",
+    "source": "https://www.daoist.org/BookSearch%28test%29/list016/11-346.pdf",
+    "sourceCode": "DZ-11-346",
+    "sourceLabel": "影印底本",
+    "sourceHash": "1038d25baa7e040ed276c905e2f1f155d883f5b974edf6505c43c9a48fe47428",
+    "chapters": [
+      {
+        "title": "老君授经",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "title": "二十四厄",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "title": "北辰与星君",
+        "start": 18,
+        "end": 28
+      },
+      {
+        "title": "北斗咒",
+        "start": 28,
+        "end": 31
+      },
+      {
+        "title": "本命修持",
+        "start": 31,
+        "end": 44
+      },
+      {
+        "title": "天师赞经",
+        "start": 44,
+        "end": 49
+      }
+    ],
+    "chapterUnit": "节",
+    "verses": [
+      {
+        "text": "尔时太上老君，以永寿元年正月七日，在太清境上太极宫中，观见众生亿劫漂沉，周回生死。",
+        "pinyin": "ěr shí tài shàng lǎo jūn ， yǐ yǒng shòu yuán nián zhēng yuè qī rì ， zài tài qīng jìng shàng tài jí gōng zhōng ， guān jiàn zhòng shēng yì jié piāo chén ， zhōu huí shēng sǐ 。",
+        "speechText": "尔时太上老君，以永寿元年正月七日，在太清境上太极宫中，观见众生亿劫漂沉，周回生死。",
+        "audio": "audio/beidou/8f5f7b9f9d8f82a6.mp3",
+        "textHash": "cf36d37767a9d626abe028aff734f7e9816a69de519816a46bafb2732cb0256c",
+        "meaning": "经文把故事的开端放在永寿元年正月初七。老君在太极宫看见众生在漫长的岁月中反复经历生死。"
+      },
+      {
+        "text": "或居人道，生在中华，或生夷狄之中，或生蛮戎之内，或富或贵，或贱或贫，暂假因缘，堕于地狱，为无定故。",
+        "pinyin": "huò jū rén dào ， shēng zài zhōng huá ， huò shēng yí dí zhī zhōng ， huò shēng mán róng zhī nèi ， huò fù huò guì ， huò jiàn huò pín ， zàn jiǎ yīn yuán ， duò yú dì yù ， wèi wú dìng gù 。",
+        "speechText": "或居人道，生在中华，或生夷狄之中，或生蛮戎之内，或富或贵，或贱或贫，暂假因缘，堕于地狱，为无定故。",
+        "audio": "audio/beidou/98d226ba3bca1963.mp3",
+        "textHash": "78ff15b627ba1082cf51e26e8b97702ccc7e4f0c21b514fa8aa99a82e01c15c1",
+        "meaning": "接连几个“或”字，写出生地、家境和地位的千差万别。“暂假因缘”说这些境遇都随条件而变。"
+      },
+      {
+        "text": "罪业牵缠，魂系阴司，受苦满足，人道将违。生居畜兽之中，或生禽虫之属，转乖人道，难复人身。如此沉沦，不自知觉，为先世迷真之故，受此轮回。",
+        "pinyin": "zuì yè qiān chán ， hún xì yīn sī ， shòu kǔ mǎn zú ， rén dào jiāng wéi 。 shēng jū chù shòu zhī zhōng ， huò shēng qín chóng zhī shǔ ， zhuǎn guāi rén dào ， nán fù rén shēn 。 rú cǐ chén lún ， bù zì zhī jué ， wèi xiān shì mí zhēn zhī gù ， shòu cǐ lún huí 。",
+        "speechText": "罪业牵缠，魂系阴司，受苦满足，人道将违。生居畜兽之中，或生禽虫之属，转乖人道，难复人身。如此沉沦，不自知觉，为先世迷真之故，受此轮回。",
+        "audio": "audio/beidou/420ac63d846174ff.mp3",
+        "textHash": "f14cb5304bcc85fb329aa6bbc382a47bcd66a65e26317ff2f9fc22fe4f93d3f3",
+        "meaning": "这一段用轮回的故事说明人身难得。“转乖”是渐渐远离，指众生在流转中离人道越来越远。"
+      },
+      {
+        "text": "乃以哀悯之心，分身教化，化身下降，至于蜀都。地神涌出，扶一玉局，而作高座。于是老君升玉局坐，授与天师北斗本命经诀，广宣要法，普济众生。",
+        "pinyin": "nǎi yǐ āi mǐn zhī xīn ， fēn shēn jiào huà ， huà shēn xià jiàng ， zhì yú shǔ dū 。 dì shén yǒng chū ， fú yī yù jú ， ér zuò gāo zuò 。 yú shì lǎo jūn shēng yù jú zuò ， shòu yǔ tiān shī běi dǒu běn mìng jīng jué ， guǎng xuān yào fǎ ， pǔ jì zhòng shēng 。",
+        "speechText": "乃以哀悯之心，分身教化，化身下降，至于蜀督。地神涌出，扶一玉局，而作高座。于是老君升玉局坐，授与天师北斗本命经诀，广宣要法，普济众生。",
+        "audio": "audio/beidou/c4a4aa5ae4cdacae.mp3",
+        "textHash": "3078b152fa89920afd1999bdb84155160450d22e9e6092665232a5fbf7c3dac0",
+        "meaning": "老君因不忍众生受苦，来到蜀都。地神托起玉座，老君登座，把经诀传给天师，请他广为传授。"
+      },
+      {
+        "text": "是时老君告天师曰：人身难得，中土难生，假使得生，正法难遇。多迷真道，多入邪宗，多种罪根，多肆巧诈，多恣淫杀，多好群情，多纵贪嗔，多沉地狱，多失人身。",
+        "pinyin": "shì shí lǎo jūn gào tiān shī yuē ： rén shēn nán dé ， zhōng tǔ nán shēng ， jiǎ shǐ dé shēng ， zhèng fǎ nán yù 。 duō mí zhēn dào ， duō rù xié zōng ， duō zhòng zuì gēn ， duō sì qiǎo zhà ， duō zì yín shā ， duō hào qún qíng ， duō zòng tān chēn ， duō chén dì yù ， duō shī rén shēn 。",
+        "speechText": "是时老君告天师曰：人身难得，中土难生，假使得生，正法难遇。多迷真道，多入邪宗，多众罪根，多肆巧诈，多恣淫杀，多号群情，多纵贪嗔，多沉地狱，多失人身。",
+        "audio": "audio/beidou/6af2847645a07764.mp3",
+        "textHash": "9440f4e1002c0eb8aa5ba3ab085d5d9029542a53411d14ae0c56f661e5180224",
+        "meaning": "老君先说得生为人、听闻正法都很难，再一连列举欺诈、贪心和嗔怒等使人迷失的行为。"
+      },
+      {
+        "text": "如此等缘，众生不悟，不知正道，迷惑者多。我今哀见此等众生，故垂法教，为说良缘，令使知道，知身性命，皆凭道生。",
+        "pinyin": "rú cǐ děng yuán ， zhòng shēng bù wù ， bù zhī zhèng dào ， mí huò zhě duō 。 wǒ jīn āi jiàn cǐ děng zhòng shēng ， gù chuí fǎ jiào ， wèi shuō liáng yuán ， lìng shǐ zhī dào ， zhī shēn xìng mìng ， jiē píng dào shēng 。",
+        "speechText": "如此等缘，众生不悟，不知正道，迷惑者多。我今哀见此等众生，故垂法教，为说良缘，令使知道，知身性命，皆凭道生。",
+        "audio": "audio/beidou/7597ca3b7a44cf35.mp3",
+        "textHash": "7e2ffc69451825bcb9ae2ad17a09145e4f4bde91f7781c777c6f3498dbabe7e8",
+        "meaning": "“垂法教”指传下教导。老君希望众生明白，自己的身体、禀性和生命都与道相连。"
+      },
+      {
+        "text": "了悟此因，长生人道，种子不绝，世世为人，不生无道之乡，不断人之根本。更能心修正道，渐入仙宗，永离轮回，超升成道。",
+        "pinyin": "liǎo wù cǐ yīn ， cháng shēng rén dào ， zhǒng zǐ bù jué ， shì shì wéi rén ， bù shēng wú dào zhī xiāng ， bù duàn rén zhī gēn běn 。 gèng néng xīn xiū zhèng dào ， jiàn rù xiān zōng ， yǒng lí lún huí ， chāo shēng chéng dào 。",
+        "speechText": "了悟此因，长生人道，种子不绝，世世为人，不生无道之乡，不断人之根本。更能心修正道，渐入仙宗，永离轮回，超升成道。",
+        "audio": "audio/beidou/db6eb6decc03957d.mp3",
+        "textHash": "789b90e0cd90fa90c928d383101a506cab78ae62631fb5aad5e9f3ad925c178e",
+        "meaning": "本段从珍惜为人的机会讲到修道。经文把世代得保人身、渐入仙道写成前后相承的愿望。"
+      },
+      {
+        "text": "我故示汝妙法，令度天民归真知命。可以本命之日修斋设醮，启祝北斗、三官五帝、九府四司，荐福消灾。",
+        "pinyin": "wǒ gù shì rǔ miào fǎ ， lìng dù tiān mín guī zhēn zhī mìng 。 kě yǐ běn mìng zhī rì xiū zhāi shè jiào ， qǐ zhù běi dǒu 、 sān guān wǔ dì 、 jiǔ fǔ sì sī ， jiàn fú xiāo zāi 。",
+        "speechText": "我故示汝妙法，令度天民归真知命。可以本命之日修斋设醮，启祝北斗、三官五帝、九府四司，荐福消灾。",
+        "audio": "audio/beidou/0b60f38f5d9b17c6.mp3",
+        "textHash": "0db07ff4081837f45a4938d0ee26b0463b6408e7545eb8dbf508f64538e9f5ae",
+        "meaning": "“本命”与出生的年辰有关。老君在这里提出修斋设醮，也就是在相应的日子设坛行礼，向神明祈愿。"
+      },
+      {
+        "text": "奏章恳愿，虔诚献礼，种种香华，时新五果。随世威仪，清净坛宇，法天像地，或于观宇，或在家庭，随力建功，请行法事，功德深重，不可具陈。",
+        "pinyin": "zòu zhāng kěn yuàn ， qián chéng xiàn lǐ ， zhǒng zhǒng xiāng huá ， shí xīn wǔ guǒ 。 suí shì wēi yí ， qīng jìng tán yǔ ， fǎ tiān xiàng dì ， huò yú guàn yǔ ， huò zài jiā tíng ， suí lì jiàn gōng ， qǐng xíng fǎ shì ， gōng dé shēn zhòng ， bù kě jù chén 。",
+        "speechText": "奏章恳愿，虔诚献礼，种种香华，时新五果。随世威仪，清净坛宇，法天像地，或于灌宇，或在家庭，随力建功，请行法事，功德深重，不可具陈。",
+        "audio": "audio/beidou/47ae9c6e1d30ca76.mp3",
+        "textHash": "7790556d0dce8740dec5ea79e1843778b88eff7d5390fe9d5c3e476f2f541e03",
+        "meaning": "“奏章”指呈上祈愿的文书。香花鲜果可以随时节选用，在道观或家中行礼，都以个人能力为度。"
+      },
+      {
+        "text": "念此大圣北斗七元真君名号，当得罪业消除，灾衰洗荡，福寿资命，善果臻身。凡有急难，可以焚香诵经，克期安泰。",
+        "pinyin": "niàn cǐ dà shèng běi dǒu qī yuán zhēn jūn míng hào ， dāng dé zuì yè xiāo chú ， zāi shuāi xǐ dàng ， fú shòu zī mìng ， shàn guǒ zhēn shēn 。 fán yǒu jí nàn ， kě yǐ fén xiāng sòng jīng ， kè qī ān tài 。",
+        "speechText": "念此大圣北斗七元真君名号，当得罪业消除，灾衰洗荡，福寿资命，善果臻身。凡有急难，可以焚香诵经，克期安泰。",
+        "audio": "audio/beidou/650679ca9febfb58.mp3",
+        "textHash": "9a69a0e09f57bae7b6a926543e81746493d719f2c7f8a5897143720fe6374d40",
+        "meaning": "七元真君是北斗七星的尊称。“克期”意为在一定期限内，这句表达遇到急难时盼望早日平安的心情。"
+      },
+      {
+        "text": "于是说大圣北斗解厄应验曰：大圣北斗七元君，能解三灾厄。大圣北斗七元君，能解四杀厄。大圣北斗七元君，能解五行厄。大圣北斗七元君，能解六害厄。",
+        "pinyin": "yú shì shuō dà shèng běi dǒu jiě è yìng yàn yuē ： dà shèng běi dǒu qī yuán jūn ， néng jiě sān zāi è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě sì shā è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě wǔ xíng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě liù hài è 。",
+        "speechText": "于是说大圣北斗解厄应验曰：大圣北斗七元君，能解三灾厄。大圣北斗七元君，能解四杀厄。大圣北斗七元君，能解五行厄。大圣北斗七元君，能解六害厄。",
+        "audio": "audio/beidou/ae6627113c7f15cd.mp3",
+        "textHash": "ecc18fb89f792a21f079175dff015d2f0e1aafc99ccaf1bf88a331427915dfcb",
+        "meaning": "从这里起，依次列举二十四种厄难。每句先称七元君，再说希望化解的困厄，开头四项是三灾、四杀、五行和六害。"
+      },
+      {
+        "text": "大圣北斗七元君，能解七伤厄。大圣北斗七元君，能解八难厄。大圣北斗七元君，能解九星厄。大圣北斗七元君，能解夫妻厄。",
+        "pinyin": "dà shèng běi dǒu qī yuán jūn ， néng jiě qī shāng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě bā nàn è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě jiǔ xīng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě fū qī è 。",
+        "speechText": "大圣北斗七元君，能解七伤厄。大圣北斗七元君，能解八难厄。大圣北斗七元君，能解九星厄。大圣北斗七元君，能解夫妻厄。",
+        "audio": "audio/beidou/7c2d914904463e35.mp3",
+        "textHash": "883e3a37b1ca6ba4d00bd204b91aca3d9449d3f344d559cdffe76fb8944f745b",
+        "meaning": "列举从七伤、八难、九星接到夫妻之间的祸患。相同的开头让每一项祈愿都可以单独诵念。"
+      },
+      {
+        "text": "大圣北斗七元君，能解男女厄。大圣北斗七元君，能解产生厄。大圣北斗七元君，能解复连厄。大圣北斗七元君，能解疫疠厄。",
+        "pinyin": "dà shèng běi dǒu qī yuán jūn ， néng jiě nán nǚ è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě chǎn shēng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě fù lián è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě yì lì è 。",
+        "speechText": "大圣北斗七元君，能解男女厄。大圣北斗七元君，能解产生厄。大圣北斗七元君，能解复连厄。大圣北斗七元君，能解疫疠厄。",
+        "audio": "audio/beidou/d32be1615130d00b.mp3",
+        "textHash": "0b9339ce31cdee2d0237ea6c2c71a1c3d360e46ab1e5cf9d6dbd837ebf046b09",
+        "meaning": "“产生”指分娩，“复连”指灾患接连牵及家人。这里也写到古人面对疫病时的忧惧。"
+      },
+      {
+        "text": "大圣北斗七元君，能解疾病厄。大圣北斗七元君，能解精邪厄。大圣北斗七元君，能解虎狼厄。大圣北斗七元君，能解虫蛇厄。",
+        "pinyin": "dà shèng běi dǒu qī yuán jūn ， néng jiě jí bìng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě jīng xié è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě hǔ láng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě chóng shé è 。",
+        "speechText": "大圣北斗七元君，能解疾病厄。大圣北斗七元君，能解精邪厄。大圣北斗七元君，能解虎狼厄。大圣北斗七元君，能解虫蛇厄。",
+        "audio": "audio/beidou/c5ce53b20b8a729b.mp3",
+        "textHash": "7b5f456f724fb94bf1fb5af8d2587d9e960e6ff1c316610926c18a983c5cc634",
+        "meaning": "这四句从自身的疾病、精邪的侵扰，说到出行时可能遇上的虎狼和虫蛇。"
+      },
+      {
+        "text": "大圣北斗七元君，能解劫贼厄。大圣北斗七元君，能解枷棒厄。大圣北斗七元君，能解横死厄。大圣北斗七元君，能解咒誓厄。",
+        "pinyin": "dà shèng běi dǒu qī yuán jūn ， néng jiě jié zéi è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě jiā bàng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě hèng sǐ è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě zhòu shì è 。",
+        "speechText": "大圣北斗七元君，能解劫贼厄。大圣北斗七元君，能解枷棒厄。大圣北斗七元君，能解横死厄。大圣北斗七元君，能解咒誓厄。",
+        "audio": "audio/beidou/180b3e0d3b84de73.mp3",
+        "textHash": "e117d5d94f0b0bef3915acc5dfedbc7d775eab5de48b0779a4d76e6ef09a9e55",
+        "meaning": "劫贼指抢掠者，枷棒代指刑罚，横死指意外身亡。最后一项写人们对诅咒和恶誓的恐惧。"
+      },
+      {
+        "text": "大圣北斗七元君，能解天罗厄。大圣北斗七元君，能解地网厄。大圣北斗七元君，能解刀兵厄。大圣北斗七元君，能解水火厄。",
+        "pinyin": "dà shèng běi dǒu qī yuán jūn ， néng jiě tiān luó è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě dì wǎng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě dāo bīng è 。 dà shèng běi dǒu qī yuán jūn ， néng jiě shuǐ huǒ è 。",
+        "speechText": "大圣北斗七元君，能解天罗厄。大圣北斗七元君，能解地网厄。大圣北斗七元君，能解刀兵厄。大圣北斗七元君，能解水火厄。",
+        "audio": "audio/beidou/2cadf812591dffb7.mp3",
+        "textHash": "5ded2b7cc85d6f06323c8fb158e66680acc54a76fbb851b560b775085b189856",
+        "meaning": "天罗、地网写无处脱身的险境。接着以兵乱、水火之灾收束，至此共列出二十四厄。"
+      },
+      {
+        "text": "于是七元君，大圣善通灵。济度诸厄难，超出苦众生。若有急告者，持诵保安宁。尽凭生百福，咸契于五行。三魂得安健，邪魅不能停。五方降真炁，万福自来并。",
+        "pinyin": "yú shì qī yuán jūn ， dà shèng shàn tōng líng 。 jì dù zhū è nàn ， chāo chū kǔ zhòng shēng 。 ruò yǒu jí gào zhě ， chí sòng bǎo ān níng 。 jìn píng shēng bǎi fú ， xián qì yú wǔ xíng 。 sān hún dé ān jiàn ， xié mèi bù néng tíng 。 wǔ fāng jiàng zhēn qì ， wàn fú zì lái bìng 。",
+        "speechText": "于是七元君，大圣善通灵。济度诸厄难，超出苦众生。若有急告者，持诵保安宁。尽凭生百福，咸契于五行。三魂得安健，邪魅不能停。五方降真气，万福自来并。",
+        "audio": "audio/beidou/cba7075967f5140d.mp3",
+        "textHash": "e4e9fd46ca147471e7f9e0b1ad4c6128ec523302f20133f97d3ea63645fe98a3",
+        "meaning": "这里改用五言韵句。经文从急难中的呼告，写到身心安宁、五方真炁汇聚的愿景。“炁”读如“气”。"
+      },
+      {
+        "text": "长生超八难，皆由奉七星。生生身自在，世世保神清。善似光中影，应如谷里声。三元神共护，万圣眼同明。无灾亦无障，永保道心宁。",
+        "pinyin": "cháng shēng chāo bā nàn ， jiē yóu fèng qī xīng 。 shēng shēng shēn zì zài ， shì shì bǎo shén qīng 。 shàn shì guāng zhōng yǐng ， yìng rú gǔ lǐ shēng 。 sān yuán shén gòng hù ， wàn shèng yǎn tóng míng 。 wú zāi yì wú zhàng ， yǒng bǎo dào xīn níng 。",
+        "speechText": "长生超八难，皆由奉七星。生生身自在，世世保神清。善似光中影，应如谷里声。三元神共护，万圣眼同明。无灾亦无障，永保道心宁。",
+        "audio": "audio/beidou/9af3e46da56d2f3b.mp3",
+        "textHash": "60e50367a9f3531155cbbe1a8abe857193aa1d9359cbca6b12626e664ad657ec",
+        "meaning": "善行与感应的关系，被比作光下的影子和山谷里的回声。末句所愿，是让向道的心常保安定。"
+      },
+      {
+        "text": "老君曰：北辰垂象，而众星拱之，为造化之枢机，作人神之主宰。宣威三界，统御万灵。判人间善恶之期，司阴府是非之目。五行共禀，七政同科。有回死注生之功，有消灾度厄之力。",
+        "pinyin": "lǎo jūn yuē ： běi chén chuí xiàng ， ér zhòng xīng gǒng zhī ， wéi zào huà zhī shū jī ， zuò rén shén zhī zhǔ zǎi 。 xuān wēi sān jiè ， tǒng yù wàn líng 。 pàn rén jiān shàn è zhī qī ， sī yīn fǔ shì fēi zhī mù 。 wǔ xíng gòng bǐng ， qī zhèng tóng kē 。 yǒu huí sǐ zhù shēng zhī gōng ， yǒu xiāo zāi dù è zhī lì 。",
+        "speechText": "老君曰：北辰垂象，而众星拱之，为造化之枢机，作人神之主宰。宣威三界，统御万灵。判人间善恶之期，司阴府是非之目。五行共禀，七政同科。有回死注生之功，有消灾度厄之力。",
+        "audio": "audio/beidou/bb4934c51c7c8010.mp3",
+        "textHash": "530a9e045de90ae1c0523b2fc552ff9f2a0d342ff47a58c72cda71c2dce673fc",
+        "meaning": "从众星环绕北辰的景象说起，经文把北斗描绘成掌理生死、察看善恶的枢纽。“七政”指日月和五星。"
+      },
+      {
+        "text": "上至帝王，下及庶人，尊卑虽则殊途，命分俱无差别。凡夫在世，迷谬者多，不知身属北斗，命由天府。有灾有患，不知解谢之门。祈福祈生，莫晓归真之路。",
+        "pinyin": "shàng zhì dì wáng ， xià jí shù rén ， zūn bēi suī zé shū tú ， mìng fèn jù wú chā bié 。 fán fū zài shì ， mí miù zhě duō ， bù zhī shēn shǔ běi dǒu ， mìng yóu tiān fǔ 。 yǒu zāi yǒu huàn ， bù zhī jiě xiè zhī mén 。 qí fú qí shēng ， mò xiǎo guī zhēn zhī lù 。",
+        "speechText": "上至帝王，下及庶人，尊卑虽则殊途，命分俱无差别。凡夫在世，迷谬者多，不知身属北斗，命由天府。有灾有患，不知解谢之门。祈福祈生，莫晓归真之路。",
+        "audio": "audio/beidou/ad74d25878d45384.mp3",
+        "textHash": "5147ae81b80d44da26b7b8ee3b2ee9f93eee7596da636dc3f0840426294a3caf",
+        "meaning": "帝王与百姓虽有地位之别，按经中所说，性命同归天府掌管。这里由天象转入人如何面对祸患。"
+      },
+      {
+        "text": "致使魂神被系，祸患来缠。或重病不痊，或邪妖克害。连年困笃，累岁迍邅。冢讼征呼，先亡复连。或上天谴责，或下鬼诉诬。",
+        "pinyin": "zhì shǐ hún shén bèi xì ， huò huàn lái chán 。 huò zhòng bìng bù quán ， huò xié yāo kè hài 。 lián nián kùn dǔ ， lěi suì zhūn zhān 。 zhǒng sòng zhēng hū ， xiān wáng fù lián 。 huò shàng tiān qiǎn zé ， huò xià guǐ sù wū 。",
+        "speechText": "致使魂神被系，祸患来缠。或重病不痊，或邪妖克害。连年困笃，累岁谆沾。冢讼征呼，先亡复连。或上天谴责，或下鬼诉诬。",
+        "audio": "audio/beidou/f26832eb53802e8b.mp3",
+        "textHash": "fdae0c72f1f9d2bc036211a657ea3646ea1e046506061f50cf76607aed814dc3",
+        "meaning": "“迍邅”读作 zhūn zhān，意为处境艰难。经文还借阴司诉讼和先人牵连，写出古人对连年困苦的理解。"
+      },
+      {
+        "text": "若有此危厄，如何救解？急须投告北斗，醮谢真君，及转真经，认本命真君，方获安泰，以至康荣。更有深妙，不可尽述。凡见北斗真形，顶礼恭敬。",
+        "pinyin": "ruò yǒu cǐ wēi è ， rú hé jiù jiě ？ jí xū tóu gào běi dǒu ， jiào xiè zhēn jūn ， jí zhuǎn zhēn jīng ， rèn běn mìng zhēn jūn ， fāng huò ān tài ， yǐ zhì kāng róng 。 gèng yǒu shēn miào ， bù kě jǐn shù 。 fán jiàn běi dǒu zhēn xíng ， dǐng lǐ gōng jìng 。",
+        "speechText": "若有此危厄，如何救解？急须投告北斗，醮谢真君，及转真经，认本命真君，方获安泰，以至康荣。更有深妙，不可尽述。凡见北斗真形，顶礼恭敬。",
+        "audio": "audio/beidou/cc4d352c7ef249f5.mp3",
+        "textHash": "d3106884b9c06fac13216fea9946b2d329fc68ca0e4d210714749b5f9aa2950d",
+        "meaning": "老君自问如何从危难中求解，接着说到投告、设醮和诵经。“转真经”在这里指诵读经文。"
+      },
+      {
+        "text": "北斗第一阳明贪狼太星君，子生人属之。北斗第二阴精巨门元星君，丑亥生人属之。北斗第三真人禄存真星君，寅戌生人属之。",
+        "pinyin": "běi dǒu dì yī yáng míng tān láng tài xīng jūn ， zǐ shēng rén shǔ zhī 。 běi dǒu dì èr yīn jīng jù mén yuán xīng jūn ， chǒu hài shēng rén shǔ zhī 。 běi dǒu dì sān zhēn rén lù cún zhēn xīng jūn ， yín xū shēng rén shǔ zhī 。",
+        "speechText": "北斗第一阳明贪狼太星君，子生人属之。北斗第二阴精巨门元星君，丑亥生人属之。北斗第三真人禄存真星君，寅戌生人属之。",
+        "audio": "audio/beidou/3647d45eb9acb6e6.mp3",
+        "textHash": "92beb9ce5596550fcd76618b658e1e8336f5760dc5cb6c7cd45aa6d6c890a4b8",
+        "meaning": "七位星君按出生年的地支分属。子年属贪狼，丑年和亥年属巨门，寅年和戌年属禄存。"
+      },
+      {
+        "text": "北斗第四玄冥文曲纽星君，卯酉生人属之。北斗第五丹元廉贞纲星君，辰申生人属之。北斗第六北极武曲纪星君，巳未生人属之。北斗第七天关破军关星君，午生人属之。",
+        "pinyin": "běi dǒu dì sì xuán míng wén qū niǔ xīng jūn ， mǎo yǒu shēng rén shǔ zhī 。 běi dǒu dì wǔ dān yuán lián zhēn gāng xīng jūn ， chén shēn shēng rén shǔ zhī 。 běi dǒu dì liù běi jí wǔ qū jì xīng jūn ， sì wèi shēng rén shǔ zhī 。 běi dǒu dì qī tiān guān pò jūn guān xīng jūn ， wǔ shēng rén shǔ zhī 。",
+        "speechText": "北斗第四玄冥文屈纽星君，卯酉生人属之。北斗第五丹元廉贞纲星君，辰申生人属之。北斗第六北极武屈纪星君，巳未生人属之。北斗第七天关破军关星君，午生人属之。",
+        "audio": "audio/beidou/f1e44126fc7e0a59.mp3",
+        "textHash": "a71f7dcd888db23ce8b51a3b48f82105ab1add2d10d4f2c017b564a6aea33eae",
+        "meaning": "卯、酉二年属文曲，辰、申属廉贞，巳、未属武曲，午年属破军。至此十二地支都已列出。"
+      },
+      {
+        "text": "北斗第八洞明外辅星君。北斗第九隐光内弼星君。上台虚精开德星君。中台六淳司空星君。下台曲生司禄星君。",
+        "pinyin": "běi dǒu dì bā dòng míng wài fǔ xīng jūn 。 běi dǒu dì jiǔ yǐn guāng nèi bì xīng jūn 。 shàng tái xū jīng kāi dé xīng jūn 。 zhōng tái liù chún sī kōng xīng jūn 。 xià tái qū shēng sī lù xīng jūn 。",
+        "speechText": "北斗第八洞明外辅星君。北斗第九隐光内弼星君。上台虚精开德星君。中台六淳司空星君。下台屈生司禄星君。",
+        "audio": "audio/beidou/12bd2c2f5e09024a.mp3",
+        "textHash": "cc5a8e9b0875cab9ce93bc0859f182d62372d3377f1eb325869f8b315e4f3637",
+        "meaning": "七星之后另列外辅、内弼，合为九辰。接着称念上台、中台、下台三位星君，后面的北斗咒还会提到他们。"
+      },
+      {
+        "text": "如是真君名号，不可得闻。凡有见闻能持念者，皆道心深重，宿有善缘。得闻持诵，其功德力莫可称量。",
+        "pinyin": "rú shì zhēn jūn míng hào ， bù kě dé wén 。 fán yǒu jiàn wén néng chí niàn zhě ， jiē dào xīn shēn zhòng ， sù yǒu shàn yuán 。 dé wén chí sòng ， qí gōng dé lì mò kě chēng liáng 。",
+        "speechText": "如是真君名号，不可得闻。凡有见闻能持念者，皆道心深重，宿有善缘。得闻持诵，其功德力莫可称量。",
+        "audio": "audio/beidou/5ff7d7e68fb15144.mp3",
+        "textHash": "93dda5728f439644a06e95262decfbdccbcfdf411b99c4f81fef6ea166a6a8a5",
+        "meaning": "“不可得闻”在这里是说难得听闻。“宿有善缘”指经文把今日的持念与往昔结下的善缘联系起来。"
+      },
+      {
+        "text": "若正信男女值此真经，智慧性圆，道心开发，出群迷径，入希夷门，归奉真宗，达生荣界。于三元八节、本命生辰、北斗下日，严置坛场，转经斋醮，依仪行道，其福无边，世世生生，不违真性，不入邪见。",
+        "pinyin": "ruò zhèng xìn nán nǚ zhí cǐ zhēn jīng ， zhì huì xìng yuán ， dào xīn kāi fā ， chū qún mí jìng ， rù xī yí mén ， guī fèng zhēn zōng ， dá shēng róng jiè 。 yú sān yuán bā jié 、 běn mìng shēng chén 、 běi dǒu xià rì ， yán zhì tán chǎng ， zhuǎn jīng zhāi jiào ， yī yí xíng dào ， qí fú wú biān ， shì shì shēng shēng ， bù wéi zhēn xìng ， bù rù xié jiàn 。",
+        "speechText": "若正信男女值此真经，智慧性圆，道心开发，出群迷径，入希夷门，归奉真宗，达生荣界。于三元八节、本命生辰、北斗下日，严置坛场，转经斋醮，依仪行道，其福无边，世世生生，不违真性，不入邪见。",
+        "audio": "audio/beidou/9b23c5fcf427fa20.mp3",
+        "textHash": "b082d42fcb39031917983db080978fefd31da51e9cd1a21b0ac159163086f243",
+        "meaning": "“希夷”指听不见、看不见的幽微之道。这里列出三元八节、本命生辰等行礼时日，并提醒持经者守住本性。"
+      },
+      {
+        "text": "持经之人，常持诵七元真君所属尊号，善功圆满，亦降吉祥。",
+        "pinyin": "chí jīng zhī rén ， cháng chí sòng qī yuán zhēn jūn suǒ shǔ zūn hào ， shàn gōng yuán mǎn ， yì jiàng jí xiáng 。",
+        "speechText": "持经之人，常持诵七元真君所属尊号，善功圆满，亦降吉祥。",
+        "audio": "audio/beidou/ccd136a4e748f7dc.mp3",
+        "textHash": "d70928c3e1b98a627fb8bca6d1f8ecfe524b39256a47ffdfe5cb8f2c796762e7",
+        "meaning": "经文把日常称念与积累善行并提。称念时，依照前文查到的本命星君尊号来读。"
+      },
+      {
+        "text": "即说北斗咒曰：北斗九辰，中天大神。上朝金阙，下覆昆仑。调理纲纪，统制乾坤。大魁贪狼，巨门禄存。文曲廉贞，武曲破军。高上玉皇，紫微帝君。",
+        "pinyin": "jí shuō běi dǒu zhòu yuē ： běi dǒu jiǔ chén ， zhōng tiān dà shén 。 shàng cháo jīn què ， xià fù kūn lún 。 tiáo lǐ gāng jì ， tǒng zhì qián kūn 。 dà kuí tān láng ， jù mén lù cún 。 wén qū lián zhēn ， wǔ qū pò jūn 。 gāo shàng yù huáng ， zǐ wēi dì jūn 。",
+        "speechText": "即说北斗咒曰：北斗九辰，中天大神。上朝金阙，下覆昆仑。调理纲纪，统制乾坤。大魁贪狼，巨门禄存。文屈廉贞，武屈破军。高上玉皇，紫微帝君。",
+        "audio": "audio/beidou/97153d7557712543.mp3",
+        "textHash": "027e9af819b7e0c6fb9d3a48f8ddbf0b85b373f751c9831cebf4427df60b6741",
+        "meaning": "北斗咒开头以四字为一句，从天上金阙写到人间昆仑，再按次序称念贪狼至破军七星。"
+      },
+      {
+        "text": "大周天界，细入微尘。何灾不灭，何福不臻？元皇正炁，来合我身。天罡所指，昼夜常轮。俗居小人，好道求灵。愿见尊仪，永保长生。",
+        "pinyin": "dà zhōu tiān jiè ， xì rù wēi chén 。 hé zāi bù miè ， hé fú bù zhēn ？ yuán huáng zhèng qì ， lái hé wǒ shēn 。 tiān gāng suǒ zhǐ ， zhòu yè cháng lún 。 sú jū xiǎo rén ， hào dào qiú líng 。 yuàn jiàn zūn yí ， yǒng bǎo cháng shēng 。",
+        "speechText": "大周天界，细入微尘。何灾不灭，何福不臻？元皇正气，来合我身。天罡所指，昼夜常轮。俗居小人，号道求灵。愿见尊仪，永保常生。",
+        "audio": "audio/beidou/a95cfff65bca7c61.mp3",
+        "textHash": "5284bd512c8273278e281e4be5e714dc074eb9a175bd332f0f950e8db0af2ae4",
+        "meaning": "“周”是遍及。先写大至天界、小至微尘，再由天罡昼夜运行转到诵者自身，表达好道求真的愿望。"
+      },
+      {
+        "text": "三台虚精，六淳曲生。生我养我，护我身形。魁𩲃𩵄䰢魓𩳐魒尊帝，急急如律令。",
+        "pinyin": "sān tái xū jīng ， liù chún qū shēng 。 shēng wǒ yǎng wǒ ， hù wǒ shēn xíng 。 kuí zhuó huān xìng bì fǔ piāo zūn dì ， jí jí rú lǜ lìng 。",
+        "speechText": "三台虚精，六淳屈生。生我养我，护我身形。魁卓欢幸毕府飘尊帝，急急如律令。",
+        "audio": "audio/beidou/555f47457bcd8003.mp3",
+        "textHash": "4ca0bd75329fded74427d3957015800427abc183f01900642b01cd68f2edbb13",
+        "meaning": "结尾称三台和七星，祈愿护佑身形。七个星名的字音依次为 kuí、zhuó、huān、xìng、bì、fǔ、piāo，末句是道教咒语常用的结束语。"
+      },
+      {
+        "text": "老君曰：凡人性命五体，悉属本命星官之所主掌。本命神将，本宿星官，常垂荫祐，主持人命，使保天年。凡俗无知，终身不悟。",
+        "pinyin": "lǎo jūn yuē ： fán rén xìng mìng wǔ tǐ ， xī shǔ běn mìng xīng guān zhī suǒ zhǔ zhǎng 。 běn mìng shén jiàng ， běn xiù xīng guān ， cháng chuí yīn yòu ， zhǔ chí rén mìng ， shǐ bǎo tiān nián 。 fán sú wú zhī ， zhōng shēn bù wù 。",
+        "speechText": "老君曰：凡人性命五体，悉属本命星官之所主掌。本命神匠，本秀星官，常垂荫祐，主持人命，使保天年。凡俗无知，终身不悟。",
+        "audio": "audio/beidou/7444389968f0b8c3.mp3",
+        "textHash": "82cca78e95ccea49ffe8a9e44bec8c39e1919a800ba57ccfe7e394f4d1a715e9",
+        "meaning": "老君接着讲本命星官。“五体”泛指全身，“本宿”指与自身相应的星宿，“天年”指自然的寿数。"
+      },
+      {
+        "text": "夫本命真君，每岁六度降在人间，降日为本命限期。有南陵使者三千人，北斗真君七千神将。本命真官降驾，众真悉来拥护，可以消灾忏罪，请福延生，随力章醮，福德增崇。",
+        "pinyin": "fū běn mìng zhēn jūn ， měi suì liù dù jiàng zài rén jiān ， jiàng rì wéi běn mìng xiàn qī 。 yǒu nán líng shǐ zhě sān qiān rén ， běi dǒu zhēn jūn qī qiān shén jiàng 。 běn mìng zhēn guān jiàng jià ， zhòng zhēn xī lái yōng hù ， kě yǐ xiāo zāi chàn zuì ， qǐng fú yán shēng ， suí lì zhāng jiào ， fú dé zēng chóng 。",
+        "speechText": "夫本命真君，每岁六度降在人间，降日为本命限期。有南陵使者三千人，北斗真君七千神匠。本命真官降驾，众真悉来拥护，可以消灾忏罪，请福延生，随力章醮，福德增崇。",
+        "audio": "audio/beidou/93a6df78677f63a1.mp3",
+        "textHash": "cfb27ba60f622a5ed8b1dc4dcf5033f2c1fa6452cd3333f62ac8fdd959ee0523",
+        "meaning": "“六度”在这里是六次。经文把真君降临的日子称为本命限期，并描绘神将、使者一同到来的场景。"
+      },
+      {
+        "text": "其有本命限期将至，自身不知，不设斋醮，不修香火，此为轻生迷本，不贵人身。天司夺禄减算除年，多致夭丧。",
+        "pinyin": "qí yǒu běn mìng xiàn qī jiāng zhì ， zì shēn bù zhī ， bù shè zhāi jiào ， bù xiū xiāng huǒ ， cǐ wéi qīng shēng mí běn ， bù guì rén shēn 。 tiān sī duó lù jiǎn suàn chú nián ， duō zhì yāo sàng 。",
+        "speechText": "其有本命限期将至，自身不知，不设斋醮，不修香火，此为轻生迷本，不贵人身。天司夺禄减算除年，多致夭丧。",
+        "audio": "audio/beidou/ccfe9b7286560ffa.mp3",
+        "textHash": "46acba0a34fe10594f6865b1e6430631becf7a1435d395f9149dafeaaad1f971",
+        "meaning": "“算”是古人用来表示寿数的单位。经文以天司减算的警语，劝人看重自己的生命和来处。"
+      },
+      {
+        "text": "迷误之者，虽遇经诀，怀不信心，毁谤真文。如此之人，身谢之后，沦没三涂，漂沉诸趣，永失人身，深可悲哀，自致斯苦。",
+        "pinyin": "mí wù zhī zhě ， suī yù jīng jué ， huái bù xìn xīn ， huǐ bàng zhēn wén 。 rú cǐ zhī rén ， shēn xiè zhī hòu ， lún mò sān tú ， piāo chén zhū qù ， yǒng shī rén shēn ， shēn kě bēi āi ， zì zhì sī kǔ 。",
+        "speechText": "迷误之者，虽遇经诀，怀不信心，毁谤真文。如此之人，身谢之后，沦没三涂，漂沉诸趣，永失人身，深可悲哀，自致斯苦。",
+        "audio": "audio/beidou/ea44c82b7c4be97c.mp3",
+        "textHash": "6da73cb73d16d6868187b4dcaed56b9a62e29aff940f3cec6352e2526d33f7e4",
+        "meaning": "“身谢”指去世，“诸趣”指轮回中的不同去处。本段用古代宗教中的因果叙述劝诫读者。"
+      },
+      {
+        "text": "若本命之日能修斋醮，善达天司，一时于本命限期，开转真经，广陈供养，使三生常为男子身，富贵聪明，人中殊胜。",
+        "pinyin": "ruò běn mìng zhī rì néng xiū zhāi jiào ， shàn dá tiān sī ， yī shí yú běn mìng xiàn qī ， kāi zhuǎn zhēn jīng ， guǎng chén gòng yǎng ， shǐ sān shēng cháng wéi nán zǐ shēn ， fù guì cōng míng ， rén zhōng shū shèng 。",
+        "speechText": "若本命之日能修斋醮，善达天司，一时于本命限期，开转真经，广陈供养，使三生常为男子身，富贵聪明，人中殊胜。",
+        "audio": "audio/beidou/9c6c6d5729cd5a59.mp3",
+        "textHash": "0bce2c8f11bd4be439cb334b9e481c2f0850d2afb131b958b7115a71563a30ad",
+        "meaning": "经文列举当时社会所看重的福报，其中对性别和身份的偏好带有时代背景，阅读时宜放回古代语境理解。"
+      },
+      {
+        "text": "其有生身果薄，虽在人中，贫穷下贱，纵知本命，无力修崇，能酌水献花，冥心望北极，稽首礼拜，念本命真君名号者，亦不虚过本命限期，皆得延生注福，系系人身，灾厄蠲除，获福无量。",
+        "pinyin": "qí yǒu shēng shēn guǒ bó ， suī zài rén zhōng ， pín qióng xià jiàn ， zòng zhī běn mìng ， wú lì xiū chóng ， néng zhuó shuǐ xiàn huā ， míng xīn wàng běi jí ， qǐ shǒu lǐ bài ， niàn běn mìng zhēn jūn míng hào zhě ， yì bù xū guò běn mìng xiàn qī ， jiē dé yán shēng zhù fú ， xì xì rén shēn ， zāi è juān chú ， huò fú wú liàng 。",
+        "speechText": "其有生身果博，虽在人中，贫穷下贱，纵知本命，无力修崇，能酌水献花，冥心望北极，起首礼拜，念本命真君名号者，亦不虚过本命限期，皆得延生注福，系系人身，灾厄捐除，获福无量。",
+        "audio": "audio/beidou/eb026b310fe0bd6c.mp3",
+        "textHash": "88835f4a3d3e0866a1fcb54120ec787d3eb68ffe734f55f4420d594a3c7b5a05",
+        "meaning": "无力置办斋醮的人，也可以斟一杯水、献一枝花，静心向北礼拜。这里用具体做法回应前文的“随力”。"
+      },
+      {
+        "text": "天师欢喜，踊跃作礼，赞叹难可得遇无上法桥。",
+        "pinyin": "tiān shī huān xǐ ， yǒng yuè zuò lǐ ， zàn tàn nán kě dé yù wú shàng fǎ qiáo 。",
+        "speechText": "天师欢喜，踊跃作礼，赞叹难可得遇无上法桥。",
+        "audio": "audio/beidou/74f77af6817f4ec6.mp3",
+        "textHash": "3b03c6841a054c54838a873c74311af4cce4e22a3447ed48ccdcd1bb8d8c7668",
+        "meaning": "天师听到这里，欣喜地起身行礼。“法桥”把教法比作一座桥，帮助人渡过困苦。"
+      },
+      {
+        "text": "老君重告天师曰：世人罪福善恶皆属天司，忏罪消灾莫越修奉。遇本命生辰，告身中元辰驿马，削落三灾九厄，保见今眷属安宁。",
+        "pinyin": "lǎo jūn chóng gào tiān shī yuē ： shì rén zuì fú shàn è jiē shǔ tiān sī ， chàn zuì xiāo zāi mò yuè xiū fèng 。 yù běn mìng shēng chén ， gào shēn zhōng yuán chén yì mǎ ， xuē luò sān zāi jiǔ è ， bǎo jiàn jīn juàn shǔ ān níng 。",
+        "speechText": "老君崇告天师曰：世人罪福善恶皆属天司，忏罪消灾莫越修奉。遇本命生辰，告身中元辰驿马，削落三灾九厄，保见今眷属安宁。",
+        "audio": "audio/beidou/8b4850d3cf759aac.mp3",
+        "textHash": "f0e1ebe7e73c1ce0471a5234b9169292f460d3f79ae43cffb7cd75f6eb9312aa",
+        "meaning": "老君再次叮嘱天师，讲到本命生辰时的悔过和祈愿。“眷属”指家人亲属。"
+      },
+      {
+        "text": "凡有上士于本命生辰，持此真文者，外伏魔精，内安真性，功沾水陆，善及存亡。悔过虔恭，渐登妙果，重立玄功，证虚无道，乃得圣智圆通。",
+        "pinyin": "fán yǒu shàng shì yú běn mìng shēng chén ， chí cǐ zhēn wén zhě ， wài fú mó jīng ， nèi ān zhēn xìng ， gōng zhān shuǐ lù ， shàn jí cún wáng 。 huǐ guò qián gōng ， jiàn dēng miào guǒ ， chóng lì xuán gōng ， zhèng xū wú dào ， nǎi dé shèng zhì yuán tōng 。",
+        "speechText": "凡有上士于本命生辰，持此真文者，外伏魔精，内安真性，功沾水陆，善及存亡。悔过虔恭，渐登妙果，崇立玄功，证虚无道，乃得圣智圆通。",
+        "audio": "audio/beidou/2f23ba2f7c7f7e56.mp3",
+        "textHash": "cba511a283c2406e4b26d182e817cad4ec51dfc8d906d224fa12ff8c4a485ee1",
+        "meaning": "“存亡”兼指在世的人与已逝的人。这一段将修持从安定自身，推及水陆众生和生者亡者。"
+      },
+      {
+        "text": "隐显莫测，出有入无，逍遥云际，升入金门，与圣合真，身超三界，永不轮转，寿量无穷，快乐自在。",
+        "pinyin": "yǐn xiǎn mò cè ， chū yǒu rù wú ， xiāo yáo yún jì ， shēng rù jīn mén ， yǔ shèng hé zhēn ， shēn chāo sān jiè ， yǒng bù lún zhuǎn ， shòu liàng wú qióng ， kuài lè zì zài 。",
+        "speechText": "隐显莫测，出有入无，逍遥云际，升入金门，与圣合真，身超三界，永不轮转，寿量无穷，快乐自在。",
+        "audio": "audio/beidou/081fd4a97823cfda.mp3",
+        "textHash": "eb3a993c97369c4c2a451a755d557d7c6306dbace8f4af75359aeb163cfe9dad",
+        "meaning": "经文以云间遨游、升入金门等形象，描写修道者所向往的逍遥自在。"
+      },
+      {
+        "text": "凡有男女于本命生辰及诸斋日，清静身心，焚香持此真文，自认北极本命所属星君，随心祷祝，善无不应，灾罪消除，致感万圣千真，俱来卫护。",
+        "pinyin": "fán yǒu nán nǚ yú běn mìng shēng chén jí zhū zhāi rì ， qīng jìng shēn xīn ， fén xiāng chí cǐ zhēn wén ， zì rèn běi jí běn mìng suǒ shǔ xīng jūn ， suí xīn dǎo zhù ， shàn wú bù yìng ， zāi zuì xiāo chú ， zhì gǎn wàn shèng qiān zhēn ， jù lái wèi hù 。",
+        "speechText": "凡有男女于本命生辰及诸斋日，清静身心，焚香持此真文，自认北极本命所属星君，随心祷祝，善无不映，灾罪消除，致感万圣千真，俱来卫护。",
+        "audio": "audio/beidou/1bbecaea5fc00bbe.mp3",
+        "textHash": "d73498f30d98966b90234f47f5a276c35587e58d95111467d735e535e047fe3b",
+        "meaning": "这段把持经的次序说得很具体，先使身心清静，再焚香读经，称念所属星君，倾诉心愿。"
+      },
+      {
+        "text": "此文所在之处，千真敬礼，万圣护持，魔鬼潜消，精灵伏匿，世有灾殃，悉皆消灭。",
+        "pinyin": "cǐ wén suǒ zài zhī chù ， qiān zhēn jìng lǐ ， wàn shèng hù chí ， mó guǐ qián xiāo ， jīng líng fú nì ， shì yǒu zāi yāng ， xī jiē xiāo miè 。",
+        "speechText": "此文所在之处，千真敬礼，万圣护持，魔鬼潜消，精灵伏匿，世有灾殃，悉皆消灭。",
+        "audio": "audio/beidou/7e5a4daa991c43d4.mp3",
+        "textHash": "17b0c7bc7042260cdd9bd3bb9d6e6fa341432b52dffa4c5e7d55873ebca11ccd",
+        "meaning": "前面说持经的人，这里转向安放经卷的地方。众真敬礼、万圣护持，都是经中描绘的护佑场景。"
+      },
+      {
+        "text": "是名北斗本命延生经诀，乃修真之径路。得道逍遥皆因此经，证圣成真皆因此经，出离生死皆因此经，保护男女皆因此经。保命延年，皆得自在，永为身宝，福寿可称。保而敬之，非人勿示。",
+        "pinyin": "shì míng běi dǒu běn mìng yán shēng jīng jué ， nǎi xiū zhēn zhī jìng lù 。 dé dào xiāo yáo jiē yīn cǐ jīng ， zhèng shèng chéng zhēn jiē yīn cǐ jīng ， chū lí shēng sǐ jiē yīn cǐ jīng ， bǎo hù nán nǚ jiē yīn cǐ jīng 。 bǎo mìng yán nián ， jiē dé zì zài ， yǒng wéi shēn bǎo ， fú shòu kě chēng 。 bǎo ér jìng zhī ， fēi rén wù shì 。",
+        "speechText": "是名北斗本命延生经诀，乃修真之径路。得道逍遥皆因此经，证圣成真皆因此经，出离生死皆因此经，保护男女皆因此经。保命延年，皆得自在，永为身宝，福寿可称。保而敬之，非人勿示。",
+        "audio": "audio/beidou/022c81dbd6c8fcc6.mp3",
+        "textHash": "7def3bb2b9c969d454dcbb4d9dda19297c148206bef85f77e852af4a92ca0444",
+        "meaning": "四次“皆因此经”把修道、出离生死和护佑众生连在一起。末句叮嘱受经者珍视经卷，慎重传授。"
+      },
+      {
+        "text": "老君说经将毕，龙鹤天仙来迎，还于玉京。是时天师受得妙法，而作是言，誓愿流行，以传善士。若有男女受持读诵，我当与十戒仙官所在拥护。于是再拜老君而说赞曰：",
+        "pinyin": "lǎo jūn shuō jīng jiāng bì ， lóng hè tiān xiān lái yíng ， huán yú yù jīng 。 shì shí tiān shī shòu dé miào fǎ ， ér zuò shì yán ， shì yuàn liú xíng ， yǐ chuán shàn shì 。 ruò yǒu nán nǚ shòu chí dú sòng ， wǒ dāng yǔ shí jiè xiān guān suǒ zài yōng hù 。 yú shì zài bài lǎo jūn ér shuō zàn yuē ：",
+        "speechText": "老君说经将毕，龙鹤天仙来迎，环于玉京。是时天师受得妙法，而作是言，誓愿流行，以传善士。若有男女受持读诵，我当与十戒仙官所在拥护。于是再拜老君而说赞曰：",
+        "audio": "audio/beidou/5af96fa849f5d8ed.mp3",
+        "textHash": "816c14e215f916ec5ec3910b8c531b85fc5d389ac6ede5a951b31dd8be709bbe",
+        "meaning": "老君说法将毕，天师立愿传经、护持读诵的人，随即再拜作赞。下面十五句都以“家有北斗经”开始。"
+      },
+      {
+        "text": "家有北斗经，本命降真灵。家有北斗经，宅舍得安宁。家有北斗经，父母保长生。家有北斗经，诸厌化为尘。家有北斗经，万邪自归正。",
+        "pinyin": "jiā yǒu běi dǒu jīng ， běn mìng jiàng zhēn líng 。 jiā yǒu běi dǒu jīng ， zhái shè dé ān níng 。 jiā yǒu běi dǒu jīng ， fù mǔ bǎo cháng shēng 。 jiā yǒu běi dǒu jīng ， zhū yàn huà wéi chén 。 jiā yǒu běi dǒu jīng ， wàn xié zì guī zhèng 。",
+        "speechText": "家有北斗经，本命降真灵。家有北斗经，宅舍德安宁。家有北斗经，父母保常生。家有北斗经，诸厌化为尘。家有北斗经，万邪自归正。",
+        "audio": "audio/beidou/1b0bd6f34651b0d7.mp3",
+        "textHash": "3c9c36a6d739a17d3f6e089a2ede55e5da66bbe82ef44aaa85661a91e6eaf0a5",
+        "meaning": "赞文前五句从本命星君写到住处和父母。“诸厌”指古人所畏惧的厌胜之术，化为尘写威胁消散。"
+      },
+      {
+        "text": "家有北斗经，营业得称情。家有北斗经，阖门自康健。家有北斗经，子孙保荣盛。家有北斗经，五路自通达。家有北斗经，众恶永消灭。",
+        "pinyin": "jiā yǒu běi dǒu jīng ， yíng yè dé chèn qíng 。 jiā yǒu běi dǒu jīng ， hé mén zì kāng jiàn 。 jiā yǒu běi dǒu jīng ， zǐ sūn bǎo róng shèng 。 jiā yǒu běi dǒu jīng ， wǔ lù zì tōng dá 。 jiā yǒu běi dǒu jīng ， zhòng è yǒng xiāo miè 。",
+        "speechText": "家有北斗经，营业德趁情。家有北斗经，阖门自康健。家有北斗经，子孙保荣盛。家有北斗经，五路自通达。家有北斗经，众恶永消灭。",
+        "audio": "audio/beidou/4ccc8f6cc3d52914.mp3",
+        "textHash": "1090dc0987f1ccf88daa734b2a34e216914245ffef3fd75c9b041bffa6870f8a",
+        "meaning": "“称情”是合乎心愿，“阖门”指全家。这几句依次祝愿生计顺遂、家人康健、子孙兴旺、出行通达。"
+      },
+      {
+        "text": "家有北斗经，六畜保兴生。家有北斗经，疾病得痊瘥。家有北斗经，财物不虚耗。家有北斗经，横事永不起。家有北斗经，长保亨利贞。",
+        "pinyin": "jiā yǒu běi dǒu jīng ， liù chù bǎo xīng shēng 。 jiā yǒu běi dǒu jīng ， jí bìng dé quán chài 。 jiā yǒu běi dǒu jīng ， cái wù bù xū hào 。 jiā yǒu běi dǒu jīng ， hèng shì yǒng bù qǐ 。 jiā yǒu běi dǒu jīng ， cháng bǎo hēng lì zhēn 。",
+        "speechText": "家有北斗经，六畜保兴生。家有北斗经，疾病得痊虿。家有北斗经，财物不虚耗。家有北斗经，横事永不起。家有北斗经，常保亨利贞。",
+        "audio": "audio/beidou/9be11a1848a703da.mp3",
+        "textHash": "1ce952a5ca1c87d7a2bdef01f3bc585c48aabe6180c5da897fdf3b1794dee7aa",
+        "meaning": "最后五句写家畜、生病、财物和意外等日常牵挂。“痊瘥”指病愈，末句归结为盼望长久安顺。"
+      },
+      {
+        "text": "老君曰：善哉善哉，汝可宣扬正教，福利无边，普及众生，永沾胜善。天师稽首礼谢，信受奉行。",
+        "pinyin": "lǎo jūn yuē ： shàn zāi shàn zāi ， rǔ kě xuān yáng zhèng jiào ， fú lì wú biān ， pǔ jí zhòng shēng ， yǒng zhān shèng shàn 。 tiān shī qǐ shǒu lǐ xiè ， xìn shòu fèng xíng 。",
+        "speechText": "老君曰：善哉善哉，汝可宣扬正叫，福利无边，普及众生，永沾胜善。天师起首礼谢，信受奉行。",
+        "audio": "audio/beidou/43f74077de235d2d.mp3",
+        "textHash": "5c5b7882f3c8bf3e54dd15945f61666338acd3ffcf9de47fa9e37690364f481e",
+        "meaning": "老君赞许天师传经的心愿，希望善意遍及众生。天师俯身行礼，表示愿意领受并照着实行，全经至此结束。"
+      }
+    ],
+    "introduction": "太上老君为何向天师授经？经文从众生在生死中流转说起，接着列出二十四厄、北斗星君的名号和北斗咒，最后以天师的十五句赞文收束。文中的祈福、延生与解厄，表达道教礼斗的信仰。为方便查读，全篇分为六节，节名为编者所加。",
+    "studySources": [
+      {
+        "title": "《道藏》第十一册，第346–348页",
+        "url": "https://www.daoist.org/BookSearch%28test%29/list016/11-346.pdf"
       }
     ]
   },

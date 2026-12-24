@@ -12,12 +12,24 @@ def main():
  data=json.loads((ROOT/'data/sutras.json').read_text());manifest=json.loads((ROOT/'audio/verses.json').read_text())
  notes=json.loads((ROOT/'sources/long_sutra_notes.json').read_text())
  records={(r['sutra'],r['index']):r for r in manifest['records']};report=[];paths=set()
+ assert len(records)==len(manifest['records']), 'duplicate audio records'
+ assert len({s['id'] for s in data})==len(data)
+ assert [(s['id'],s['shortTitle']) for s in data[:2]]==[('heart_sutra','观音心经'),('beidou','北斗经')]
+ sources={'taizang_nine':ROOT/'sources/user/taizang_nine.json','beidou':ROOT/'sources/daozang/beidou.txt'}
  for s in data:
   if s['id'] in notes:assert len(notes[s['id']])==len(s['verses']),('commentary count',s['id'])
-  raw=ROOT/'sources/user/taizang_nine.json' if s['id']=='taizang_nine' else ROOT/'sources/cbeta'/f'{s["sourceCode"]}.xml'
+  raw=sources.get(s['id'],ROOT/'sources/cbeta'/f'{s["sourceCode"]}.xml')
   assert hashlib.sha256(raw.read_bytes()).hexdigest()==s['sourceHash']
-  body=E.parse(str(raw)).find('.//t:body',NS) if s['id']!='taizang_nine' else None
-  if s['id']=='taizang_nine':
+  if s['id'] not in sources:body=E.parse(str(raw)).find('.//t:body',NS)
+  if s['id']=='beidou':
+   text=raw.read_text().strip()
+   sections=text.split('\n\n')
+   assert len(sections)==len(s['chapters'])==6 and len(han(text))==2414
+   assert text.count('大聖北斗七元君，能解')==24 and text.count('家有北斗經')==15
+   for section,ch in zip(sections,s['chapters']):
+    assert [cc.convert(t) for t in section.splitlines()]==[v['text'] for v in s['verses'][ch['start']:ch['end']]]
+   selected=[E.Element('p')];selected[0].text=text
+  elif s['id']=='taizang_nine':
    supplied=json.loads(raw.read_text())['rows']
    assert len(supplied)==len(s['verses'])
    for row,v in zip(supplied,s['verses']):

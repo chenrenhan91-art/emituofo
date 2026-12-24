@@ -9,3 +9,9 @@ node_modules
 wrangler.jsonc
 .gitignore
 .assetsignore
+appstore/
+ios/
+voices/
+*.log
+.dev.vars*
+.env*

@@ -75,6 +75,496 @@
       "bytes": 43200
     },
     {
+      "sutra": "beidou",
+      "index": 0,
+      "text": "尔时太上老君，以永寿元年正月七日，在太清境上太极宫中，观见众生亿劫漂沉，周回生死。",
+      "speechText": "尔时太上老君，以永寿元年正月七日，在太清境上太极宫中，观见众生亿劫漂沉，周回生死。",
+      "textHash": "cf36d37767a9d626abe028aff734f7e9816a69de519816a46bafb2732cb0256c",
+      "audio": "audio/beidou/8f5f7b9f9d8f82a6.mp3",
+      "audioHash": "af747a103981671cb4753738cb045e6f5e256eaf491e92dddbb69a5f5c3a9002",
+      "bytes": 68544
+    },
+    {
+      "sutra": "beidou",
+      "index": 1,
+      "text": "或居人道，生在中华，或生夷狄之中，或生蛮戎之内，或富或贵，或贱或贫，暂假因缘，堕于地狱，为无定故。",
+      "speechText": "或居人道，生在中华，或生夷狄之中，或生蛮戎之内，或富或贵，或贱或贫，暂假因缘，堕于地狱，为无定故。",
+      "textHash": "78ff15b627ba1082cf51e26e8b97702ccc7e4f0c21b514fa8aa99a82e01c15c1",
+      "audio": "audio/beidou/98d226ba3bca1963.mp3",
+      "audioHash": "d82dd61ea95fbac06ab6f5c5cc87a3bf1b4bea07f339c5a42062656cf730c58b",
+      "bytes": 81216
+    },
+    {
+      "sutra": "beidou",
+      "index": 2,
+      "text": "罪业牵缠，魂系阴司，受苦满足，人道将违。生居畜兽之中，或生禽虫之属，转乖人道，难复人身。如此沉沦，不自知觉，为先世迷真之故，受此轮回。",
+      "speechText": "罪业牵缠，魂系阴司，受苦满足，人道将违。生居畜兽之中，或生禽虫之属，转乖人道，难复人身。如此沉沦，不自知觉，为先世迷真之故，受此轮回。",
+      "textHash": "f14cb5304bcc85fb329aa6bbc382a47bcd66a65e26317ff2f9fc22fe4f93d3f3",
+      "audio": "audio/beidou/420ac63d846174ff.mp3",
+      "audioHash": "0ef9cf176dffcba7065ed8d8e726296f7c30af8ff84693817c4c7af9300c6eb1",
+      "bytes": 117792
+    },
+    {
+      "sutra": "beidou",
+      "index": 3,
+      "text": "乃以哀悯之心，分身教化，化身下降，至于蜀都。地神涌出，扶一玉局，而作高座。于是老君升玉局坐，授与天师北斗本命经诀，广宣要法，普济众生。",
+      "speechText": "乃以哀悯之心，分身教化，化身下降，至于蜀督。地神涌出，扶一玉局，而作高座。于是老君升玉局坐，授与天师北斗本命经诀，广宣要法，普济众生。",
+      "textHash": "3078b152fa89920afd1999bdb84155160450d22e9e6092665232a5fbf7c3dac0",
+      "audio": "audio/beidou/c4a4aa5ae4cdacae.mp3",
+      "audioHash": "674014cb0bec7154c0a56430d1d84010d4e694380aeff5dd86587e24512b7edb",
+      "bytes": 113904
+    },
+    {
+      "sutra": "beidou",
+      "index": 4,
+      "text": "是时老君告天师曰：人身难得，中土难生，假使得生，正法难遇。多迷真道，多入邪宗，多种罪根，多肆巧诈，多恣淫杀，多好群情，多纵贪嗔，多沉地狱，多失人身。",
+      "speechText": "是时老君告天师曰：人身难得，中土难生，假使得生，正法难遇。多迷真道，多入邪宗，多众罪根，多肆巧诈，多恣淫杀，多号群情，多纵贪嗔，多沉地狱，多失人身。",
+      "textHash": "9440f4e1002c0eb8aa5ba3ab085d5d9029542a53411d14ae0c56f661e5180224",
+      "audio": "audio/beidou/6af2847645a07764.mp3",
+      "audioHash": "f965ab8069f9d2ee5d63880dc3063218eea105c7313f48b3eec268f21039ffc7",
+      "bytes": 127152
+    },
+    {
+      "sutra": "beidou",
+      "index": 5,
+      "text": "如此等缘，众生不悟，不知正道，迷惑者多。我今哀见此等众生，故垂法教，为说良缘，令使知道，知身性命，皆凭道生。",
+      "speechText": "如此等缘，众生不悟，不知正道，迷惑者多。我今哀见此等众生，故垂法教，为说良缘，令使知道，知身性命，皆凭道生。",
+      "textHash": "7e2ffc69451825bcb9ae2ad17a09145e4f4bde91f7781c777c6f3498dbabe7e8",
+      "audio": "audio/beidou/7597ca3b7a44cf35.mp3",
+      "audioHash": "7e3c98287c569d262f554d112a4c6b55991729e9fcb61b57aba5ce04939c96ce",
+      "bytes": 92160
+    },
+    {
+      "sutra": "beidou",
+      "index": 6,
+      "text": "了悟此因，长生人道，种子不绝，世世为人，不生无道之乡，不断人之根本。更能心修正道，渐入仙宗，永离轮回，超升成道。",
+      "speechText": "了悟此因，长生人道，种子不绝，世世为人，不生无道之乡，不断人之根本。更能心修正道，渐入仙宗，永离轮回，超升成道。",
+      "textHash": "789b90e0cd90fa90c928d383101a506cab78ae62631fb5aad5e9f3ad925c178e",
+      "audio": "audio/beidou/db6eb6decc03957d.mp3",
+      "audioHash": "e05b681b3d067422acb105906d0f2152774d509a6a7330581c507e74695f32ea",
+      "bytes": 93744
+    },
+    {
+      "sutra": "beidou",
+      "index": 7,
+      "text": "我故示汝妙法，令度天民归真知命。可以本命之日修斋设醮，启祝北斗、三官五帝、九府四司，荐福消灾。",
+      "speechText": "我故示汝妙法，令度天民归真知命。可以本命之日修斋设醮，启祝北斗、三官五帝、九府四司，荐福消灾。",
+      "textHash": "0db07ff4081837f45a4938d0ee26b0463b6408e7545eb8dbf508f64538e9f5ae",
+      "audio": "audio/beidou/0b60f38f5d9b17c6.mp3",
+      "audioHash": "e3d215d27de809bd0044e55136a2c2b089efce7f2fb63d72b7a2d01078e8bc2f",
+      "bytes": 78912
+    },
+    {
+      "sutra": "beidou",
+      "index": 8,
+      "text": "奏章恳愿，虔诚献礼，种种香华，时新五果。随世威仪，清净坛宇，法天像地，或于观宇，或在家庭，随力建功，请行法事，功德深重，不可具陈。",
+      "speechText": "奏章恳愿，虔诚献礼，种种香华，时新五果。随世威仪，清净坛宇，法天像地，或于灌宇，或在家庭，随力建功，请行法事，功德深重，不可具陈。",
+      "textHash": "7790556d0dce8740dec5ea79e1843778b88eff7d5390fe9d5c3e476f2f541e03",
+      "audio": "audio/beidou/47ae9c6e1d30ca76.mp3",
+      "audioHash": "9112138a5d2941aca58431ec78b64b665dd45d935e7d0bae95282fc026311715",
+      "bytes": 112320
+    },
+    {
+      "sutra": "beidou",
+      "index": 9,
+      "text": "念此大圣北斗七元真君名号，当得罪业消除，灾衰洗荡，福寿资命，善果臻身。凡有急难，可以焚香诵经，克期安泰。",
+      "speechText": "念此大圣北斗七元真君名号，当得罪业消除，灾衰洗荡，福寿资命，善果臻身。凡有急难，可以焚香诵经，克期安泰。",
+      "textHash": "9a69a0e09f57bae7b6a926543e81746493d719f2c7f8a5897143720fe6374d40",
+      "audio": "audio/beidou/650679ca9febfb58.mp3",
+      "audioHash": "0715bfe8014f74aa5a42e96994ed4a770c5e11f77fa41abbe2f3ecc281b65917",
+      "bytes": 88416
+    },
+    {
+      "sutra": "beidou",
+      "index": 10,
+      "text": "于是说大圣北斗解厄应验曰：大圣北斗七元君，能解三灾厄。大圣北斗七元君，能解四杀厄。大圣北斗七元君，能解五行厄。大圣北斗七元君，能解六害厄。",
+      "speechText": "于是说大圣北斗解厄应验曰：大圣北斗七元君，能解三灾厄。大圣北斗七元君，能解四杀厄。大圣北斗七元君，能解五行厄。大圣北斗七元君，能解六害厄。",
+      "textHash": "ecc18fb89f792a21f079175dff015d2f0e1aafc99ccaf1bf88a331427915dfcb",
+      "audio": "audio/beidou/ae6627113c7f15cd.mp3",
+      "audioHash": "af65f41220f920d5a72f41393748c6cd4d01e561479da8aceff4978215182a40",
+      "bytes": 118368
+    },
+    {
+      "sutra": "beidou",
+      "index": 11,
+      "text": "大圣北斗七元君，能解七伤厄。大圣北斗七元君，能解八难厄。大圣北斗七元君，能解九星厄。大圣北斗七元君，能解夫妻厄。",
+      "speechText": "大圣北斗七元君，能解七伤厄。大圣北斗七元君，能解八难厄。大圣北斗七元君，能解九星厄。大圣北斗七元君，能解夫妻厄。",
+      "textHash": "883e3a37b1ca6ba4d00bd204b91aca3d9449d3f344d559cdffe76fb8944f745b",
+      "audio": "audio/beidou/7c2d914904463e35.mp3",
+      "audioHash": "24d122d768078157ccc2540e26456757d03bdc55ca5631a7a43b1b84610931d4",
+      "bytes": 97056
+    },
+    {
+      "sutra": "beidou",
+      "index": 12,
+      "text": "大圣北斗七元君，能解男女厄。大圣北斗七元君，能解产生厄。大圣北斗七元君，能解复连厄。大圣北斗七元君，能解疫疠厄。",
+      "speechText": "大圣北斗七元君，能解男女厄。大圣北斗七元君，能解产生厄。大圣北斗七元君，能解复连厄。大圣北斗七元君，能解疫疠厄。",
+      "textHash": "0b9339ce31cdee2d0237ea6c2c71a1c3d360e46ab1e5cf9d6dbd837ebf046b09",
+      "audio": "audio/beidou/d32be1615130d00b.mp3",
+      "audioHash": "7d14727cc050cfc88f1c71f160224abdeb34f6c3fd60de282731ae2e923364ee",
+      "bytes": 97344
+    },
+    {
+      "sutra": "beidou",
+      "index": 13,
+      "text": "大圣北斗七元君，能解疾病厄。大圣北斗七元君，能解精邪厄。大圣北斗七元君，能解虎狼厄。大圣北斗七元君，能解虫蛇厄。",
+      "speechText": "大圣北斗七元君，能解疾病厄。大圣北斗七元君，能解精邪厄。大圣北斗七元君，能解虎狼厄。大圣北斗七元君，能解虫蛇厄。",
+      "textHash": "7b5f456f724fb94bf1fb5af8d2587d9e960e6ff1c316610926c18a983c5cc634",
+      "audio": "audio/beidou/c5ce53b20b8a729b.mp3",
+      "audioHash": "d43ae240366f1a13d18d08aeec7b0e9c4a11566713bba541ad4437f8bec4610a",
+      "bytes": 97344
+    },
+    {
+      "sutra": "beidou",
+      "index": 14,
+      "text": "大圣北斗七元君，能解劫贼厄。大圣北斗七元君，能解枷棒厄。大圣北斗七元君，能解横死厄。大圣北斗七元君，能解咒誓厄。",
+      "speechText": "大圣北斗七元君，能解劫贼厄。大圣北斗七元君，能解枷棒厄。大圣北斗七元君，能解横死厄。大圣北斗七元君，能解咒誓厄。",
+      "textHash": "e117d5d94f0b0bef3915acc5dfedbc7d775eab5de48b0779a4d76e6ef09a9e55",
+      "audio": "audio/beidou/180b3e0d3b84de73.mp3",
+      "audioHash": "7125f8093d528dab6fe8363b9cb1e2ca5ca366e0bb934674ee7bc90b7a93ae5d",
+      "bytes": 97776
+    },
+    {
+      "sutra": "beidou",
+      "index": 15,
+      "text": "大圣北斗七元君，能解天罗厄。大圣北斗七元君，能解地网厄。大圣北斗七元君，能解刀兵厄。大圣北斗七元君，能解水火厄。",
+      "speechText": "大圣北斗七元君，能解天罗厄。大圣北斗七元君，能解地网厄。大圣北斗七元君，能解刀兵厄。大圣北斗七元君，能解水火厄。",
+      "textHash": "5ded2b7cc85d6f06323c8fb158e66680acc54a76fbb851b560b775085b189856",
+      "audio": "audio/beidou/2cadf812591dffb7.mp3",
+      "audioHash": "7af3dd0ea99d9f2ec353a4f832f20838fd550396d71811e376d698e598840127",
+      "bytes": 96768
+    },
+    {
+      "sutra": "beidou",
+      "index": 16,
+      "text": "于是七元君，大圣善通灵。济度诸厄难，超出苦众生。若有急告者，持诵保安宁。尽凭生百福，咸契于五行。三魂得安健，邪魅不能停。五方降真炁，万福自来并。",
+      "speechText": "于是七元君，大圣善通灵。济度诸厄难，超出苦众生。若有急告者，持诵保安宁。尽凭生百福，咸契于五行。三魂得安健，邪魅不能停。五方降真气，万福自来并。",
+      "textHash": "e4e9fd46ca147471e7f9e0b1ad4c6128ec523302f20133f97d3ea63645fe98a3",
+      "audio": "audio/beidou/cba7075967f5140d.mp3",
+      "audioHash": "e2d0835c3b7aef2866b71d8c9900299d5d8da78532379e5e35f9f5e0e0b2c295",
+      "bytes": 132048
+    },
+    {
+      "sutra": "beidou",
+      "index": 17,
+      "text": "长生超八难，皆由奉七星。生生身自在，世世保神清。善似光中影，应如谷里声。三元神共护，万圣眼同明。无灾亦无障，永保道心宁。",
+      "speechText": "长生超八难，皆由奉七星。生生身自在，世世保神清。善似光中影，应如谷里声。三元神共护，万圣眼同明。无灾亦无障，永保道心宁。",
+      "textHash": "60e50367a9f3531155cbbe1a8abe857193aa1d9359cbca6b12626e664ad657ec",
+      "audio": "audio/beidou/9af3e46da56d2f3b.mp3",
+      "audioHash": "ee334ccd9c907c3c90730de456d1107f1429aca3e5b981f2702edeaacf41b66a",
+      "bytes": 111168
+    },
+    {
+      "sutra": "beidou",
+      "index": 18,
+      "text": "老君曰：北辰垂象，而众星拱之，为造化之枢机，作人神之主宰。宣威三界，统御万灵。判人间善恶之期，司阴府是非之目。五行共禀，七政同科。有回死注生之功，有消灾度厄之力。",
+      "speechText": "老君曰：北辰垂象，而众星拱之，为造化之枢机，作人神之主宰。宣威三界，统御万灵。判人间善恶之期，司阴府是非之目。五行共禀，七政同科。有回死注生之功，有消灾度厄之力。",
+      "textHash": "530a9e045de90ae1c0523b2fc552ff9f2a0d342ff47a58c72cda71c2dce673fc",
+      "audio": "audio/beidou/bb4934c51c7c8010.mp3",
+      "audioHash": "ae651168e48424a4ef59d3b70ae5f27a47020ca32661b6ca305510bc0c62cccf",
+      "bytes": 144864
+    },
+    {
+      "sutra": "beidou",
+      "index": 19,
+      "text": "上至帝王，下及庶人，尊卑虽则殊途，命分俱无差别。凡夫在世，迷谬者多，不知身属北斗，命由天府。有灾有患，不知解谢之门。祈福祈生，莫晓归真之路。",
+      "speechText": "上至帝王，下及庶人，尊卑虽则殊途，命分俱无差别。凡夫在世，迷谬者多，不知身属北斗，命由天府。有灾有患，不知解谢之门。祈福祈生，莫晓归真之路。",
+      "textHash": "5147ae81b80d44da26b7b8ee3b2ee9f93eee7596da636dc3f0840426294a3caf",
+      "audio": "audio/beidou/ad74d25878d45384.mp3",
+      "audioHash": "85aee66f85a3d4894135621964d0f87f81f16a8ab4664a387cbc5fe29b748cea",
+      "bytes": 123264
+    },
+    {
+      "sutra": "beidou",
+      "index": 20,
+      "text": "致使魂神被系，祸患来缠。或重病不痊，或邪妖克害。连年困笃，累岁迍邅。冢讼征呼，先亡复连。或上天谴责，或下鬼诉诬。",
+      "speechText": "致使魂神被系，祸患来缠。或重病不痊，或邪妖克害。连年困笃，累岁谆沾。冢讼征呼，先亡复连。或上天谴责，或下鬼诉诬。",
+      "textHash": "fdae0c72f1f9d2bc036211a657ea3646ea1e046506061f50cf76607aed814dc3",
+      "audio": "audio/beidou/f26832eb53802e8b.mp3",
+      "audioHash": "b3182877f821df25f2f9a0fcbf5f5f1857b3170de513dcd508361662aaf92ebe",
+      "bytes": 105696
+    },
+    {
+      "sutra": "beidou",
+      "index": 21,
+      "text": "若有此危厄，如何救解？急须投告北斗，醮谢真君，及转真经，认本命真君，方获安泰，以至康荣。更有深妙，不可尽述。凡见北斗真形，顶礼恭敬。",
+      "speechText": "若有此危厄，如何救解？急须投告北斗，醮谢真君，及转真经，认本命真君，方获安泰，以至康荣。更有深妙，不可尽述。凡见北斗真形，顶礼恭敬。",
+      "textHash": "d3106884b9c06fac13216fea9946b2d329fc68ca0e4d210714749b5f9aa2950d",
+      "audio": "audio/beidou/cc4d352c7ef249f5.mp3",
+      "audioHash": "1b74a3e4a7bbd884e52fc97d0e4925f340c5b55776ac0b1e0fcc21ed201000b2",
+      "bytes": 116352
+    },
+    {
+      "sutra": "beidou",
+      "index": 22,
+      "text": "北斗第一阳明贪狼太星君，子生人属之。北斗第二阴精巨门元星君，丑亥生人属之。北斗第三真人禄存真星君，寅戌生人属之。",
+      "speechText": "北斗第一阳明贪狼太星君，子生人属之。北斗第二阴精巨门元星君，丑亥生人属之。北斗第三真人禄存真星君，寅戌生人属之。",
+      "textHash": "92beb9ce5596550fcd76618b658e1e8336f5760dc5cb6c7cd45aa6d6c890a4b8",
+      "audio": "audio/beidou/3647d45eb9acb6e6.mp3",
+      "audioHash": "c511df65a1876f884e5d757dc245ba17d9cb0a449db56408938f3f4c3a1bfadd",
+      "bytes": 96048
+    },
+    {
+      "sutra": "beidou",
+      "index": 23,
+      "text": "北斗第四玄冥文曲纽星君，卯酉生人属之。北斗第五丹元廉贞纲星君，辰申生人属之。北斗第六北极武曲纪星君，巳未生人属之。北斗第七天关破军关星君，午生人属之。",
+      "speechText": "北斗第四玄冥文屈纽星君，卯酉生人属之。北斗第五丹元廉贞纲星君，辰申生人属之。北斗第六北极武屈纪星君，巳未生人属之。北斗第七天关破军关星君，午生人属之。",
+      "textHash": "a71f7dcd888db23ce8b51a3b48f82105ab1add2d10d4f2c017b564a6aea33eae",
+      "audio": "audio/beidou/f1e44126fc7e0a59.mp3",
+      "audioHash": "282a36fe6f1bcea425f01ff07ff23e42dd33ad733bf4c9d87e980714bf036cf5",
+      "bytes": 127008
+    },
+    {
+      "sutra": "beidou",
+      "index": 24,
+      "text": "北斗第八洞明外辅星君。北斗第九隐光内弼星君。上台虚精开德星君。中台六淳司空星君。下台曲生司禄星君。",
+      "speechText": "北斗第八洞明外辅星君。北斗第九隐光内弼星君。上台虚精开德星君。中台六淳司空星君。下台屈生司禄星君。",
+      "textHash": "cc5a8e9b0875cab9ce93bc0859f182d62372d3377f1eb325869f8b315e4f3637",
+      "audio": "audio/beidou/12bd2c2f5e09024a.mp3",
+      "audioHash": "9d8d3c8223ad35195335716d82f496d53d09465f142f09981fffac7bf272cec1",
+      "bytes": 93456
+    },
+    {
+      "sutra": "beidou",
+      "index": 25,
+      "text": "如是真君名号，不可得闻。凡有见闻能持念者，皆道心深重，宿有善缘。得闻持诵，其功德力莫可称量。",
+      "speechText": "如是真君名号，不可得闻。凡有见闻能持念者，皆道心深重，宿有善缘。得闻持诵，其功德力莫可称量。",
+      "textHash": "93dda5728f439644a06e95262decfbdccbcfdf411b99c4f81fef6ea166a6a8a5",
+      "audio": "audio/beidou/5ff7d7e68fb15144.mp3",
+      "audioHash": "bd6004955b9210d74731a700a7513afe12b93a5ad1d0e01dfe219af7e7985a61",
+      "bytes": 80640
+    },
+    {
+      "sutra": "beidou",
+      "index": 26,
+      "text": "若正信男女值此真经，智慧性圆，道心开发，出群迷径，入希夷门，归奉真宗，达生荣界。于三元八节、本命生辰、北斗下日，严置坛场，转经斋醮，依仪行道，其福无边，世世生生，不违真性，不入邪见。",
+      "speechText": "若正信男女值此真经，智慧性圆，道心开发，出群迷径，入希夷门，归奉真宗，达生荣界。于三元八节、本命生辰、北斗下日，严置坛场，转经斋醮，依仪行道，其福无边，世世生生，不违真性，不入邪见。",
+      "textHash": "b082d42fcb39031917983db080978fefd31da51e9cd1a21b0ac159163086f243",
+      "audio": "audio/beidou/9b23c5fcf427fa20.mp3",
+      "audioHash": "fc7fc67f5e5250a1f8ba2c3c29582e9d21dd6da9c3eba84226998b4a023c117a",
+      "bytes": 152784
+    },
+    {
+      "sutra": "beidou",
+      "index": 27,
+      "text": "持经之人，常持诵七元真君所属尊号，善功圆满，亦降吉祥。",
+      "speechText": "持经之人，常持诵七元真君所属尊号，善功圆满，亦降吉祥。",
+      "textHash": "d70928c3e1b98a627fb8bca6d1f8ecfe524b39256a47ffdfe5cb8f2c796762e7",
+      "audio": "audio/beidou/ccd136a4e748f7dc.mp3",
+      "audioHash": "bf61efff74fa26e056673716a5cb1cea215719da877bbb97e9ca642d96339291",
+      "bytes": 46944
+    },
+    {
+      "sutra": "beidou",
+      "index": 28,
+      "text": "即说北斗咒曰：北斗九辰，中天大神。上朝金阙，下覆昆仑。调理纲纪，统制乾坤。大魁贪狼，巨门禄存。文曲廉贞，武曲破军。高上玉皇，紫微帝君。",
+      "speechText": "即说北斗咒曰：北斗九辰，中天大神。上朝金阙，下覆昆仑。调理纲纪，统制乾坤。大魁贪狼，巨门禄存。文屈廉贞，武屈破军。高上玉皇，紫微帝君。",
+      "textHash": "027e9af819b7e0c6fb9d3a48f8ddbf0b85b373f751c9831cebf4427df60b6741",
+      "audio": "audio/beidou/97153d7557712543.mp3",
+      "audioHash": "da7cde86a9a2dbb487e758f34d0f4551b8c2bbb7e0b19f14627d98a337aeebc7",
+      "bytes": 127584
+    },
+    {
+      "sutra": "beidou",
+      "index": 29,
+      "text": "大周天界，细入微尘。何灾不灭，何福不臻？元皇正炁，来合我身。天罡所指，昼夜常轮。俗居小人，好道求灵。愿见尊仪，永保长生。",
+      "speechText": "大周天界，细入微尘。何灾不灭，何福不臻？元皇正气，来合我身。天罡所指，昼夜常轮。俗居小人，号道求灵。愿见尊仪，永保常生。",
+      "textHash": "5284bd512c8273278e281e4be5e714dc074eb9a175bd332f0f950e8db0af2ae4",
+      "audio": "audio/beidou/a95cfff65bca7c61.mp3",
+      "audioHash": "b01a92416b518b0fd872c0d253ccb00c2b4650175e37e084a2bb257d105d9c9e",
+      "bytes": 115488
+    },
+    {
+      "sutra": "beidou",
+      "index": 30,
+      "text": "三台虚精，六淳曲生。生我养我，护我身形。魁𩲃𩵄䰢魓𩳐魒尊帝，急急如律令。",
+      "speechText": "三台虚精，六淳屈生。生我养我，护我身形。魁卓欢幸毕府飘尊帝，急急如律令。",
+      "textHash": "4ca0bd75329fded74427d3957015800427abc183f01900642b01cd68f2edbb13",
+      "audio": "audio/beidou/555f47457bcd8003.mp3",
+      "audioHash": "38ae74f05c3e0459dbbf9f12432e44850e917af8714c44a5859894a36c318d8e",
+      "bytes": 66096
+    },
+    {
+      "sutra": "beidou",
+      "index": 31,
+      "text": "老君曰：凡人性命五体，悉属本命星官之所主掌。本命神将，本宿星官，常垂荫祐，主持人命，使保天年。凡俗无知，终身不悟。",
+      "speechText": "老君曰：凡人性命五体，悉属本命星官之所主掌。本命神匠，本秀星官，常垂荫祐，主持人命，使保天年。凡俗无知，终身不悟。",
+      "textHash": "82cca78e95ccea49ffe8a9e44bec8c39e1919a800ba57ccfe7e394f4d1a715e9",
+      "audio": "audio/beidou/7444389968f0b8c3.mp3",
+      "audioHash": "0c519bb32a6d56310e9aed0138e34b400aa28264da58a31dfad807dae5470db7",
+      "bytes": 101088
+    },
+    {
+      "sutra": "beidou",
+      "index": 32,
+      "text": "夫本命真君，每岁六度降在人间，降日为本命限期。有南陵使者三千人，北斗真君七千神将。本命真官降驾，众真悉来拥护，可以消灾忏罪，请福延生，随力章醮，福德增崇。",
+      "speechText": "夫本命真君，每岁六度降在人间，降日为本命限期。有南陵使者三千人，北斗真君七千神匠。本命真官降驾，众真悉来拥护，可以消灾忏罪，请福延生，随力章醮，福德增崇。",
+      "textHash": "cfb27ba60f622a5ed8b1dc4dcf5033f2c1fa6452cd3333f62ac8fdd959ee0523",
+      "audio": "audio/beidou/93a6df78677f63a1.mp3",
+      "audioHash": "47d9ae5b7d6f38ace93d46f2e4bd5f95623816684eb0c9342edbd3ffc42b5a89",
+      "bytes": 129456
+    },
+    {
+      "sutra": "beidou",
+      "index": 33,
+      "text": "其有本命限期将至，自身不知，不设斋醮，不修香火，此为轻生迷本，不贵人身。天司夺禄减算除年，多致夭丧。",
+      "speechText": "其有本命限期将至，自身不知，不设斋醮，不修香火，此为轻生迷本，不贵人身。天司夺禄减算除年，多致夭丧。",
+      "textHash": "46acba0a34fe10594f6865b1e6430631becf7a1435d395f9149dafeaaad1f971",
+      "audio": "audio/beidou/ccfe9b7286560ffa.mp3",
+      "audioHash": "8b81954aafa5977bac63f1a6177e576a769051eb0de32e5135f710be166c7d2f",
+      "bytes": 85248
+    },
+    {
+      "sutra": "beidou",
+      "index": 34,
+      "text": "迷误之者，虽遇经诀，怀不信心，毁谤真文。如此之人，身谢之后，沦没三涂，漂沉诸趣，永失人身，深可悲哀，自致斯苦。",
+      "speechText": "迷误之者，虽遇经诀，怀不信心，毁谤真文。如此之人，身谢之后，沦没三涂，漂沉诸趣，永失人身，深可悲哀，自致斯苦。",
+      "textHash": "6da73cb73d16d6868187b4dcaed56b9a62e29aff940f3cec6352e2526d33f7e4",
+      "audio": "audio/beidou/ea44c82b7c4be97c.mp3",
+      "audioHash": "e34e7abc74eb3d4f801b2877045a60b58aa587be632bf1ae30d09b43de12bc13",
+      "bytes": 96624
+    },
+    {
+      "sutra": "beidou",
+      "index": 35,
+      "text": "若本命之日能修斋醮，善达天司，一时于本命限期，开转真经，广陈供养，使三生常为男子身，富贵聪明，人中殊胜。",
+      "speechText": "若本命之日能修斋醮，善达天司，一时于本命限期，开转真经，广陈供养，使三生常为男子身，富贵聪明，人中殊胜。",
+      "textHash": "0bce2c8f11bd4be439cb334b9e481c2f0850d2afb131b958b7115a71563a30ad",
+      "audio": "audio/beidou/9c6c6d5729cd5a59.mp3",
+      "audioHash": "efd2124af63ea5e9443e7e3f9fcfb4e7931f0a6cd859307a842f168ccd7c1691",
+      "bytes": 86688
+    },
+    {
+      "sutra": "beidou",
+      "index": 36,
+      "text": "其有生身果薄，虽在人中，贫穷下贱，纵知本命，无力修崇，能酌水献花，冥心望北极，稽首礼拜，念本命真君名号者，亦不虚过本命限期，皆得延生注福，系系人身，灾厄蠲除，获福无量。",
+      "speechText": "其有生身果博，虽在人中，贫穷下贱，纵知本命，无力修崇，能酌水献花，冥心望北极，起首礼拜，念本命真君名号者，亦不虚过本命限期，皆得延生注福，系系人身，灾厄捐除，获福无量。",
+      "textHash": "88835f4a3d3e0866a1fcb54120ec787d3eb68ffe734f55f4420d594a3c7b5a05",
+      "audio": "audio/beidou/eb026b310fe0bd6c.mp3",
+      "audioHash": "4fdae400917459389af1193df0bdd056dfcb8a24755c10d61e4ba3631bbcdc08",
+      "bytes": 137952
+    },
+    {
+      "sutra": "beidou",
+      "index": 37,
+      "text": "天师欢喜，踊跃作礼，赞叹难可得遇无上法桥。",
+      "speechText": "天师欢喜，踊跃作礼，赞叹难可得遇无上法桥。",
+      "textHash": "3b03c6841a054c54838a873c74311af4cce4e22a3447ed48ccdcd1bb8d8c7668",
+      "audio": "audio/beidou/74f77af6817f4ec6.mp3",
+      "audioHash": "a9b16e821072bddd328bd9e9b5e0c1d98bd9f5d4ecac6d8f32581554760d06d0",
+      "bytes": 37008
+    },
+    {
+      "sutra": "beidou",
+      "index": 38,
+      "text": "老君重告天师曰：世人罪福善恶皆属天司，忏罪消灾莫越修奉。遇本命生辰，告身中元辰驿马，削落三灾九厄，保见今眷属安宁。",
+      "speechText": "老君崇告天师曰：世人罪福善恶皆属天司，忏罪消灾莫越修奉。遇本命生辰，告身中元辰驿马，削落三灾九厄，保见今眷属安宁。",
+      "textHash": "f0e1ebe7e73c1ce0471a5234b9169292f460d3f79ae43cffb7cd75f6eb9312aa",
+      "audio": "audio/beidou/8b4850d3cf759aac.mp3",
+      "audioHash": "71410ec226e0d126f7e53b0feee8afdd1f0b9c8e9dbf669e666420b03abf1159",
+      "bytes": 99504
+    },
+    {
+      "sutra": "beidou",
+      "index": 39,
+      "text": "凡有上士于本命生辰，持此真文者，外伏魔精，内安真性，功沾水陆，善及存亡。悔过虔恭，渐登妙果，重立玄功，证虚无道，乃得圣智圆通。",
+      "speechText": "凡有上士于本命生辰，持此真文者，外伏魔精，内安真性，功沾水陆，善及存亡。悔过虔恭，渐登妙果，崇立玄功，证虚无道，乃得圣智圆通。",
+      "textHash": "cba511a283c2406e4b26d182e817cad4ec51dfc8d906d224fa12ff8c4a485ee1",
+      "audio": "audio/beidou/2f23ba2f7c7f7e56.mp3",
+      "audioHash": "3740f16dca2478d05b54e65677cc33b7b07d82d7b7e528a10150114d6b1f2686",
+      "bytes": 107712
+    },
+    {
+      "sutra": "beidou",
+      "index": 40,
+      "text": "隐显莫测，出有入无，逍遥云际，升入金门，与圣合真，身超三界，永不轮转，寿量无穷，快乐自在。",
+      "speechText": "隐显莫测，出有入无，逍遥云际，升入金门，与圣合真，身超三界，永不轮转，寿量无穷，快乐自在。",
+      "textHash": "eb3a993c97369c4c2a451a755d557d7c6306dbace8f4af75359aeb163cfe9dad",
+      "audio": "audio/beidou/081fd4a97823cfda.mp3",
+      "audioHash": "db17ee498b2a8f3c975df2419854566b9c3d1ffacf53821d0258b5d1f4446811",
+      "bytes": 77328
+    },
+    {
+      "sutra": "beidou",
+      "index": 41,
+      "text": "凡有男女于本命生辰及诸斋日，清静身心，焚香持此真文，自认北极本命所属星君，随心祷祝，善无不应，灾罪消除，致感万圣千真，俱来卫护。",
+      "speechText": "凡有男女于本命生辰及诸斋日，清静身心，焚香持此真文，自认北极本命所属星君，随心祷祝，善无不映，灾罪消除，致感万圣千真，俱来卫护。",
+      "textHash": "d73498f30d98966b90234f47f5a276c35587e58d95111467d735e535e047fe3b",
+      "audio": "audio/beidou/1bbecaea5fc00bbe.mp3",
+      "audioHash": "00815963ebaba8f8eef22a85212c7799d257a89c43df1a14484c20ce4c8016e0",
+      "bytes": 105696
+    },
+    {
+      "sutra": "beidou",
+      "index": 42,
+      "text": "此文所在之处，千真敬礼，万圣护持，魔鬼潜消，精灵伏匿，世有灾殃，悉皆消灭。",
+      "speechText": "此文所在之处，千真敬礼，万圣护持，魔鬼潜消，精灵伏匿，世有灾殃，悉皆消灭。",
+      "textHash": "17b0c7bc7042260cdd9bd3bb9d6e6fa341432b52dffa4c5e7d55873ebca11ccd",
+      "audio": "audio/beidou/7e5a4daa991c43d4.mp3",
+      "audioHash": "f977e4cb1afa1317e34289fe61915deb82e0a2e22f191b45006af63ee5d2255e",
+      "bytes": 64080
+    },
+    {
+      "sutra": "beidou",
+      "index": 43,
+      "text": "是名北斗本命延生经诀，乃修真之径路。得道逍遥皆因此经，证圣成真皆因此经，出离生死皆因此经，保护男女皆因此经。保命延年，皆得自在，永为身宝，福寿可称。保而敬之，非人勿示。",
+      "speechText": "是名北斗本命延生经诀，乃修真之径路。得道逍遥皆因此经，证圣成真皆因此经，出离生死皆因此经，保护男女皆因此经。保命延年，皆得自在，永为身宝，福寿可称。保而敬之，非人勿示。",
+      "textHash": "7def3bb2b9c969d454dcbb4d9dda19297c148206bef85f77e852af4a92ca0444",
+      "audio": "audio/beidou/022c81dbd6c8fcc6.mp3",
+      "audioHash": "f886f4104965e21c7930a0cf70e15dd9a4c2ee999c59436940f17256c6cd587b",
+      "bytes": 143712
+    },
+    {
+      "sutra": "beidou",
+      "index": 44,
+      "text": "老君说经将毕，龙鹤天仙来迎，还于玉京。是时天师受得妙法，而作是言，誓愿流行，以传善士。若有男女受持读诵，我当与十戒仙官所在拥护。于是再拜老君而说赞曰：",
+      "speechText": "老君说经将毕，龙鹤天仙来迎，环于玉京。是时天师受得妙法，而作是言，誓愿流行，以传善士。若有男女受持读诵，我当与十戒仙官所在拥护。于是再拜老君而说赞曰：",
+      "textHash": "816c14e215f916ec5ec3910b8c531b85fc5d389ac6ede5a951b31dd8be709bbe",
+      "audio": "audio/beidou/5af96fa849f5d8ed.mp3",
+      "audioHash": "ac2f7cfdb3e35bb472a70b8f66eb9834d2d3cf581c1a81822c1b3044f48ca4b5",
+      "bytes": 128736
+    },
+    {
+      "sutra": "beidou",
+      "index": 45,
+      "text": "家有北斗经，本命降真灵。家有北斗经，宅舍得安宁。家有北斗经，父母保长生。家有北斗经，诸厌化为尘。家有北斗经，万邪自归正。",
+      "speechText": "家有北斗经，本命降真灵。家有北斗经，宅舍德安宁。家有北斗经，父母保常生。家有北斗经，诸厌化为尘。家有北斗经，万邪自归正。",
+      "textHash": "3c9c36a6d739a17d3f6e089a2ede55e5da66bbe82ef44aaa85661a91e6eaf0a5",
+      "audio": "audio/beidou/1b0bd6f34651b0d7.mp3",
+      "audioHash": "652e8788f549d6101249a53d585f0f2cd32c224eb447f1134f7c0b245235101b",
+      "bytes": 106560
+    },
+    {
+      "sutra": "beidou",
+      "index": 46,
+      "text": "家有北斗经，营业得称情。家有北斗经，阖门自康健。家有北斗经，子孙保荣盛。家有北斗经，五路自通达。家有北斗经，众恶永消灭。",
+      "speechText": "家有北斗经，营业德趁情。家有北斗经，阖门自康健。家有北斗经，子孙保荣盛。家有北斗经，五路自通达。家有北斗经，众恶永消灭。",
+      "textHash": "1090dc0987f1ccf88daa734b2a34e216914245ffef3fd75c9b041bffa6870f8a",
+      "audio": "audio/beidou/4ccc8f6cc3d52914.mp3",
+      "audioHash": "4367dcb5f913872c3349355d6da8da3ded2b4988e7b95d32ee80f219ab3b4e70",
+      "bytes": 105552
+    },
+    {
+      "sutra": "beidou",
+      "index": 47,
+      "text": "家有北斗经，六畜保兴生。家有北斗经，疾病得痊瘥。家有北斗经，财物不虚耗。家有北斗经，横事永不起。家有北斗经，长保亨利贞。",
+      "speechText": "家有北斗经，六畜保兴生。家有北斗经，疾病得痊虿。家有北斗经，财物不虚耗。家有北斗经，横事永不起。家有北斗经，常保亨利贞。",
+      "textHash": "1ce952a5ca1c87d7a2bdef01f3bc585c48aabe6180c5da897fdf3b1794dee7aa",
+      "audio": "audio/beidou/9be11a1848a703da.mp3",
+      "audioHash": "af2f7bb978f6306a949bb704412ceb5a0ff41ab36081407aa69b45bdd5f19606",
+      "bytes": 104976
+    },
+    {
+      "sutra": "beidou",
+      "index": 48,
+      "text": "老君曰：善哉善哉，汝可宣扬正教，福利无边，普及众生，永沾胜善。天师稽首礼谢，信受奉行。",
+      "speechText": "老君曰：善哉善哉，汝可宣扬正叫，福利无边，普及众生，永沾胜善。天师起首礼谢，信受奉行。",
+      "textHash": "5c5b7882f3c8bf3e54dd15945f61666338acd3ffcf9de47fa9e37690364f481e",
+      "audio": "audio/beidou/43f74077de235d2d.mp3",
+      "audioHash": "71e678f6859b3f342e157951e78f2634a03b69c677bf1f00f660b5f026334f75",
+      "bytes": 77472
+    },
+    {
       "sutra": "diamond_sutra",
       "index": 0,
       "text": "如是我闻：",

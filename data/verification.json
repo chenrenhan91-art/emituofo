@@ -9,6 +9,14 @@
       "characters": 260
     },
     {
+      "id": "beidou",
+      "title": "太上玄灵北斗本命延生真经",
+      "source": "https://www.daoist.org/BookSearch%28test%29/list016/11-346.pdf",
+      "paragraphs": 49,
+      "annotatedParagraphs": 49,
+      "characters": 2414
+    },
+    {
       "id": "diamond_sutra",
       "title": "金刚般若波罗蜜经",
       "source": "https://cbetaonline.dila.edu.tw/zh/T08n0235",
@@ -73,8 +81,8 @@
       "characters": 782
     }
   ],
-  "audioFiles": 1316,
-  "audioSeconds": 32844.98,
+  "audioFiles": 1365,
+  "audioSeconds": 33680.59,
   "sourceTextMatches": true,
   "pinyinAligned": true,
   "audioHashesMatch": true,

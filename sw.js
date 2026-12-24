@@ -1,8 +1,8 @@
-const CACHE = "lingtai-cbeta-eb3e0512e76b";
+const VERSION = "reader-163aba5e3a01";
+const CACHE = "lingtai-" + VERSION;
 const ASSETS = [
   "/",
-  "/index.html",
-  "/data/sutras.js?v=cbeta-eb3e0512e76b",
+  ...["sutras", "ksitigarbha_sutra", "lotus_sutra"].map(book => "/data/" + book + ".js?v=" + VERSION),
   "/manifest.webmanifest",
   "/assets/ip-waiting.jpg",
   "/assets/ip-rejoice.jpg",
@@ -10,80 +10,73 @@ const ASSETS = [
   "/assets/ip-comfort.jpg",
   "/assets/logo-seal.jpg",
   "/assets/muyu-body.jpg",
+  "/assets/rare-a.woff",
+  "/assets/rare-b.woff",
   "/assets/icon-192.png",
   "/assets/apple-touch-icon.png",
   "/assets/app-icon-512.png"
 ];
 
-self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(CACHE).then(async (cache) => {
-      await Promise.all(
-        ASSETS.map((url) => cache.add(url).catch(() => null))
-      );
-    }).then(() => self.skipWaiting())
-  );
+self.addEventListener("install", event => {
+  event.waitUntil((async () => {
+    // Keep the last working edition if a new book or the home page fails to download.
+    const cache = await caches.open(CACHE);
+    await cache.addAll(ASSETS.map(url => new Request(url, { cache: "reload" })));
+    await self.skipWaiting();
+  })());
 });
 
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)))
-    ).then(() => self.clients.claim())
-  );
+self.addEventListener("activate", event => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(key => key.startsWith("lingtai-") && key !== CACHE).map(key => caches.delete(key)));
+    await self.clients.claim();
+  })());
 });
 
-function isNavigate(request) {
-  return request.mode === "navigate" ||
-    (request.method === "GET" && request.headers.get("accept") || "").includes("text/html");
-}
-
-function sameOrigin(url) {
-  return url.origin === self.location.origin;
-}
-
-self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET") return;
-  const url = new URL(event.request.url);
-  if (!sameOrigin(url)) return;
-  // Media range responses must not enter CacheStorage as partial files.
-  if (event.request.headers.has("range")) return;
-
-  // /index.html 会被 Pages 308 到 /，导航统一走首页，避免独立 App 里跟跳失败
-  if (isNavigate(event.request) || url.pathname === "/index.html") {
-    event.respondWith(
-      fetch("/")
-        .then((response) => {
-          if (response.ok && response.status === 200) {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => {
-              cache.put("/", copy.clone());
-              cache.put("/index.html", copy);
-            });
-          }
-          return response;
-        })
-        .catch(async () => {
-          return (await caches.match("/")) ||
-            (await caches.match("/index.html")) ||
-            Response.error();
-        })
-    );
-    return;
+async function audioResponse(request, id) {
+  // Only complete, explicitly downloaded tracks enter these per-book caches.
+  const response = await caches.match(request.url, { cacheName: "recitation-" + id });
+  if (!response) return fetch(request);
+  const range = request.headers.get("Range");
+  if (!range) return response;
+  const match = /^bytes=(\d*)-(\d*)$/i.exec(range);
+  if (!match || !(match[1] || match[2])) return response;
+  const blob = await response.blob();
+  const start = match[1] ? Number(match[1]) : Math.max(0, blob.size - Number(match[2]));
+  const end = match[1] && match[2] ? Math.min(Number(match[2]), blob.size - 1) : blob.size - 1;
+  if (start > end) {
+    return new Response(null, { status: 416, headers: { "Content-Range": "bytes */" + blob.size } });
   }
+  return new Response(blob.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      "Content-Type": blob.type || "audio/mpeg",
+      "Accept-Ranges": "bytes",
+      "Content-Length": String(end - start + 1),
+      "Content-Range": "bytes " + start + "-" + end + "/" + blob.size
+    }
+  });
+}
 
-  event.respondWith(
-    caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request)
-        .then((response) => {
-          if (response.ok && response.status === 200) {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        })
-        .catch(() => Response.error());
-    })
-  );
+self.addEventListener("fetch", event => {
+  const request = event.request;
+  if (request.method !== "GET") return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+  const track = /^\/audio\/([a-z_]+)\/[a-f0-9]+\.mp3$/.exec(url.pathname);
+  if (track) {
+    event.respondWith(audioResponse(request, track[1]));
+  } else if (request.mode === "navigate" && ["/", "/index.html"].includes(url.pathname)) {
+    // Leave /privacy, /support and source documents on their actual routes.
+    event.respondWith((async () => {
+      try {
+        const response = await fetch("/", { cache: "no-cache" });
+        if (response.ok) return response;
+      } catch {}
+      return (await caches.match("/", { cacheName: CACHE })) || Response.error();
+    })());
+  } else if (ASSETS.includes(url.pathname + url.search)) {
+    event.respondWith(caches.match(request, { cacheName: CACHE }).then(cached => cached || fetch(request)));
+  }
 });

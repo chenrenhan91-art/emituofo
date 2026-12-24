@@ -2,7 +2,8 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="阅读观音心经、北斗经等十篇经文。支持普通话逐段朗读、拼音、白话注释和本机功课记录。">
   <meta name="theme-color" content="#16110E">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
@@ -14,6 +15,19 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="icon" type="image/png" href="assets/icon-192.png">
   <style>
+    /* Small Hanazono subsets for characters absent from common system fonts. */
+    @font-face {
+      font-family: "Lingtai Rare";
+      src: url("assets/rare-a.woff") format("woff");
+      unicode-range: U+3400-4DBF, U+7081, U+8FCD, U+9085, U+9B52-9B53;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Lingtai Rare";
+      src: url("assets/rare-b.woff") format("woff");
+      unicode-range: U+20000-323AF;
+      font-display: swap;
+    }
     :root {
       --bg: #16110E;
       --bg-elev: #1E1713;
@@ -21,7 +35,7 @@
       --line: rgba(232, 217, 196, 0.1);
       --text: #E8D9C4;
       --text-dim: #9A8774;
-      --text-faint: #6E5D4E;
+      --text-faint: #A18D79;
       --gold: #C4A36A;
       --gold-deep: #A68448;
       --ink: #2A211C;
@@ -30,7 +44,7 @@
       --safe-b: env(safe-area-inset-bottom, 0px);
       --tab-h: 56px;
       --dock: calc(var(--tab-h) + var(--safe-b));
-      --font-serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+      --font-serif: "Lingtai Rare", "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
       --font-ui: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
       --ease: cubic-bezier(0.16, 1, 0.3, 1);
       --radius: 20px;
@@ -50,6 +64,8 @@
 
     button, input, select { font-family: inherit; color: inherit; }
     button { border: 0; background: none; cursor: pointer; }
+    button:disabled { cursor: default; opacity: .55; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
     img { display: block; max-width: 100%; }
 
     #app {
@@ -241,13 +257,55 @@
       color: var(--text-faint);
     }
 
+    .quick-reads {
+      display: flex;
+      align-items: center;
+      width: min(100%, 320px);
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .quick-reads button { font-size: 14px; min-height: 44px; }
+    .quick-reads .pill { flex: 1; padding-inline: 6px; }
+    .library-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-height: 42px;
+      color: var(--gold);
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+    .library-btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.7; }
+    #library {
+      width: min(92vw, 460px);
+      max-height: min(84dvh, 760px);
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: var(--bg-elev);
+      color: var(--text);
+      padding: 0 18px 10px;
+      overscroll-behavior: contain;
+    }
+    #library::backdrop { background: rgba(8,5,3,.76); }
+    .library-top, .library-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .library-top { position: sticky; top: 0; background: var(--bg-elev); padding-block: 8px; }
+    .library-top h2 { font: 600 20px var(--font-serif); margin: 0; }
+    .library-top button, .library-item em { color: var(--gold); font: 13px var(--font-ui); }
+    .library-top button { min-height: 44px; }
+    .library-item { width: 100%; padding: 12px 2px; border-top: 1px solid var(--line); text-align: left; }
+    .library-item strong { font: 600 17px var(--font-serif); }
+    .library-item small { display: block; color: var(--text-dim); margin-top: 5px; font-size: 12px; }
+    .library-item em { white-space: nowrap; }
+    .library-item[aria-current=true] strong { color: var(--gold); }
+    #view-read { max-width: 780px; margin-inline: auto; padding-bottom: var(--dock); }
     .read-top {
       padding: calc(var(--safe-t) + 8px) 16px 0;
       flex-shrink: 0;
     }
     .read-title-row {
       display: flex;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
       gap: 12px;
     }
@@ -294,17 +352,20 @@
       place-items: center;
     }
     .icon-btn:active { background: var(--bg-soft); }
+    .reader-library { display: flex; align-items: center; gap: 6px; margin: 10px 0; }
     .pills {
       display: flex;
+      flex: 1;
       gap: 8px;
       overflow-x: auto;
-      margin: 14px 0 10px;
-      padding-bottom: 4px;
+      padding: 4px;
+      margin-left: -4px;
       scrollbar-width: none;
     }
     .pills::-webkit-scrollbar { display: none; }
     .pill {
       flex: none;
+      min-height: 38px;
       padding: 8px 14px;
       border-radius: 999px;
       font-size: 13px;
@@ -321,7 +382,9 @@
       flex: 1;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
-      padding: 4px 18px calc(var(--dock) + 84px);
+      overscroll-behavior: contain;
+      padding: 4px 18px 18px;
+      scroll-padding-block: 8px;
     }
     .verse {
       padding: 16px 2px 18px;
@@ -331,8 +394,8 @@
     .verse.is-on { background: linear-gradient(90deg, rgba(196,163,106,0.08), transparent); margin: 0 -18px; padding-left: 20px; padding-right: 20px; border-left: 2px solid var(--gold); border-bottom-color: transparent; }
     .verse-text.with-pinyin { line-height: 2.7; }
     #sutra-sub a { color: var(--gold-deep); text-underline-offset: 3px; }
-    .verse-text ruby { ruby-align: center; }
-    .verse-text rt { font-family: sans-serif; font-weight: 400; font-size: 0.45em; letter-spacing: 0; color: var(--gold-deep); }
+    .verse-text ruby { ruby-align: center; ruby-overhang: none; padding-inline: .07em; }
+    .verse-text rt { font-family: var(--font-ui); font-weight: 400; font-size: max(10px, .52em); letter-spacing: 0; color: var(--gold); }
     .verse-pinyin {
       font-size: 11px;
       letter-spacing: 0.04em;
@@ -360,10 +423,9 @@
     .fs-3 .verse-text { font-size: 24px; }
 
     .read-dock {
-      position: absolute;
-      left: 16px;
-      right: 16px;
-      bottom: calc(var(--dock) + 10px);
+      padding: 10px 16px;
+      border-top: 1px solid var(--line);
+      flex-shrink: 0;
       display: grid;
       grid-template-columns: 1fr 1.15fr;
       gap: 8px;
@@ -645,11 +707,12 @@
       inset: 0;
       z-index: 100;
       display: flex;
+      visibility: hidden;
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.28s var(--ease);
     }
-    .overlay.is-on, .sheet.is-on { opacity: 1; pointer-events: auto; }
+    .overlay.is-on, .sheet.is-on { visibility: visible; opacity: 1; pointer-events: auto; }
     .overlay { align-items: center; justify-content: center; padding: 24px; }
     #welcome { background: var(--bg); }
     #celebrate { background: rgba(12, 9, 7, 0.94); }
@@ -676,9 +739,12 @@
       font-size: 14px;
     }
 
-    .sheet { align-items: flex-end; background: rgba(0,0,0,0.45); }
+    .sheet { align-items: flex-end; justify-content: center; background: rgba(0,0,0,0.45); }
     .sheet-panel {
       width: 100%;
+      max-width: 560px;
+      max-height: 94dvh;
+      overflow-y: auto;
       background: var(--bg-elev);
       border-radius: 22px 22px 0 0;
       padding: 8px 22px calc(var(--safe-b) + 18px);
@@ -760,12 +826,14 @@
     }
     .seg button.is-on { background: var(--gold); color: var(--ink); }
 
+    .download-row { margin-top: 8px; border-top: 1px solid var(--line); }
+    .download-row button { font-size: 13px; color: var(--gold); min-height: 44px; }
     .toast {
       position: fixed;
       left: 50%;
       bottom: calc(var(--dock) + 24px);
       transform: translate(-50%, 12px);
-      z-index: 90;
+      z-index: 110;
       padding: 10px 16px;
       border-radius: 999px;
       background: rgba(38, 30, 25, 0.94);
@@ -790,6 +858,22 @@
     .legal-links a { color: var(--text-dim); text-decoration: none; }
     .legal-links a:active { color: var(--gold); }
 
+    @media (max-height: 570px) {
+      .read-top { padding-top: var(--safe-t); }
+      .reader-library, .chapter-nav { margin-block: 2px; }
+      .read-dock { padding-block: 4px; }
+      .celebrate img, .welcome img { max-height: 29dvh; }
+    }
+    @media (min-width: 800px) {
+      .tabbar { padding-inline: calc((100vw - 720px) / 2); }
+      .home { padding-top: 5vh; }
+      .home-cta { margin-top: clamp(16px, 5vh, 64px); }
+      #view-me { max-width: 620px; margin-inline: auto; }
+      .read-top { padding-top: 18px; }
+      .pills { gap: 5px; }
+      .pills .pill { padding-inline: 6px; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation: none !important;
@@ -808,23 +892,26 @@
       <p class="day-quote-src" id="home-quote-src">《大智度论》 · 轻点阿澄换一句</p>
       <button class="lesson-card" id="btn-lesson" type="button">
         <div class="lesson-top">
-          <strong id="lesson-title">心经</strong>
+          <strong id="lesson-title">观音心经</strong>
           <span id="lesson-streak">连续 0 天</span>
         </div>
         <p class="lesson-meta" id="lesson-meta">今日 0 遍 · 发愿 21 · 约 3 分</p>
         <p class="lesson-hook" id="lesson-hook">尚未开诵 · 点此开始</p>
       </button>
+      <div id="quick-reads" class="quick-reads" aria-label="常读经文">
+        <button class="library-btn" id="home-library" type="button" aria-haspopup="dialog">全部经文 ›</button>
+      </div>
       <div class="home-cta">
-        <button class="btn-gold" id="btn-next" type="button">诵《心经》</button>
+        <button class="btn-gold" id="btn-next" type="button">诵《观音心经》</button>
         <p class="cta-hint" id="home-hint">诵完一遍，今日即续</p>
       </div>
     </section>
 
-    <section id="view-read" class="view">
+    <section id="view-read" class="view" inert>
       <div class="read-top">
         <div class="read-title-row">
           <div>
-            <h1 class="read-title" id="sutra-title">心经</h1>
+            <h1 class="read-title" id="sutra-title">观音心经</h1>
             <p class="read-sub" id="sutra-sub"></p>
           </div>
           <div class="read-settings-control">
@@ -834,11 +921,16 @@
             </button>
           </div>
         </div>
-        <div class="pills" id="sutra-pills"></div>
+        <div class="reader-library">
+          <div class="pills" id="sutra-pills" aria-label="选择经文"></div>
+          <button id="btn-library" class="library-btn" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h2m3 0h13M3 12h2m3 0h13M3 19h2m3 0h13"/></svg>目录
+          </button>
+        </div>
         <div class="chapter-nav" id="chapter-nav" hidden>
-          <button id="chapter-prev" type="button" aria-label="上一品">上一品</button>
+          <button id="chapter-prev" type="button">上一品</button>
           <select id="chapter-select" aria-label="选择经文章节"></select>
-          <button id="chapter-next" type="button" aria-label="下一品">下一品</button>
+          <button id="chapter-next" type="button">下一品</button>
         </div>
       </div>
       <div class="verse-list fs-1" id="verse-list"></div>
@@ -848,7 +940,7 @@
       </div>
     </section>
 
-    <section id="view-muyu" class="view muyu-wrap">
+    <section id="view-muyu" class="view muyu-wrap" inert>
       <div class="view-scroll" style="display:flex;flex-direction:column;align-items:center;">
         <div class="count-label">本次已诵</div>
         <div class="count-big" id="count-session">0<em>遍</em></div>
@@ -911,7 +1003,7 @@
       </div>
     </section>
 
-    <section id="view-me" class="view">
+    <section id="view-me" class="view" inert>
       <div class="view-scroll">
         <div class="me-head">
           <img class="me-avatar" src="assets/logo-seal.jpg" alt="阿澄">
@@ -949,7 +1041,9 @@
           <span>·</span>
           <a href="support.html">支持</a>
           <span>·</span>
-          <a href="https://cbetaonline.dila.edu.tw/" rel="noopener noreferrer">经文底本</a>
+          <a href="https://cbetaonline.dila.edu.tw/" rel="noopener noreferrer">CBETA</a>
+          <span>·</span>
+          <a href="https://www.daoist.org/BookSearch%28test%29/list016/11-346.pdf" rel="noopener noreferrer">北斗经底本</a>
         </div>
       </div>
     </section>
@@ -973,6 +1067,14 @@
       </button>
     </nav>
   </div>
+
+  <dialog id="library" aria-labelledby="library-heading">
+    <div class="library-top">
+      <h2 id="library-heading">经文目录</h2>
+      <button id="close-library" type="button" autofocus>关闭</button>
+    </div>
+    <div id="library-list"></div>
+  </dialog>
 
   <div class="overlay" id="welcome">
     <div class="welcome">
@@ -1013,7 +1115,7 @@
     <div class="sheet-panel">
       <div class="grab"></div>
       <h3>读经</h3>
-      <div class="setting-row">拼音标注<button class="toggle" id="tog-pinyin" type="button"><i></i></button></div>
+      <div class="setting-row">拼音标注<button class="toggle" id="tog-pinyin" type="button" aria-label="显示拼音标注"><i></i></button></div>
       <div class="setting-row">白话注释<button class="toggle is-on" id="tog-meaning" type="button" aria-label="显示白话注释"><i></i></button></div>
       <div class="setting-row">语速
         <div class="seg" id="seg-rate">
@@ -1031,14 +1133,25 @@
           <button type="button" data-fs="3">特</button>
         </div>
       </div>
+      <div class="setting-row download-row" id="download-row" style="display:none">
+        <span id="download-title">离线朗读</span>
+        <div>
+          <button type="button" id="btn-download" aria-live="polite"></button>
+          <button type="button" id="remove-download" hidden>移除</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <button type="button" class="btn-ghost" id="read-start">回到篇首</button>
+        <button type="button" class="btn-ghost" id="close-settings">完成</button>
+      </div>
     </div>
   </div>
 
-  <div class="toast" id="toast"></div>
+  <div class="toast" id="toast" role="status"></div>
 
-  <script src="data/sutras.js?v=cbeta-eb3e0512e76b"></script>
+  <script src="data/sutras.js?v=reader-163aba5e3a01"></script>
   <script>
-    const CORPUS_VERSION = "cbeta-eb3e0512e76b";
+    const CORPUS_VERSION = "reader-163aba5e3a01";
     const ACHIEVEMENTS = [
       { id: "first", mark: "初", title: "初诵", desc: "完成第一遍", test: (s) => s.totalCount >= 1 },
       { id: "dedicate", mark: "向", title: "回向", desc: "完成一次回向", test: (s) => s.hasDedicated },
@@ -1086,11 +1199,14 @@
       unlocked: [],
       lastFreezeMsg: false,
       isReadingAll: false,
+      paused: false,
+      nextStep: null,
       isLooping: false,
       readingIndex: -1,
       quoteDay: "",
       quoteIndex: 0,
-      lastRead: null,
+      positions: {},
+      onboarded: false,
       dedication: "",
       dayLog: {},
       savedAt: 0,
@@ -1145,8 +1261,6 @@
       }
     }
     const audio = new ZenAudio();
-    const synth = window.speechSynthesis;
-    let utterance = null;
     let speakGen = 0;
     const reciter = new Audio();
     reciter.setAttribute("playsinline", "true");
@@ -1165,6 +1279,13 @@
     const haptic = (ms) => { if (navigator.vibrate) navigator.vibrate(ms); };
     const doneToday = () => S.streak.lastDate === todayStr();
     const STORE_KEY = "lingtai_v1";
+    // v1 persisted array offsets. This is the published order before 北斗经 was added.
+    const LEGACY_ORDER = [
+      "heart_sutra", "diamond_sutra", "dabei_mantra", "pumen_pin", "amituo_sutra",
+      "eight_realizations", "ksitigarbha_sutra", "lotus_sutra", "taizang_nine"
+    ];
+    const currentBook = () => SUTRA_DATABASE[S.sutra];
+    const savedBookId = (entry) => entry?.sutraId || LEGACY_ORDER[entry?.sutra];
     const asNum = (v, fallback) => (typeof v === "number" && Number.isFinite(v) ? v : fallback);
     const asBool = (v, fallback) => (typeof v === "boolean" ? v : fallback);
     const asStr = (v, fallback) => (typeof v === "string" ? v : fallback);
@@ -1220,12 +1341,11 @@
       return next;
     }
     function snapshot() {
-      const onboarded = localStorage.getItem("lingtai_onboarded") === "1";
       return {
-        v: 1,
+        v: 2,
         corpusVersion: CORPUS_VERSION,
         savedAt: Date.now(),
-        sutra: S.sutra,
+        sutraId: currentBook().id,
         chapter: S.chapter,
         sessionCount: S.sessionCount,
         todayCount: S.todayCount,
@@ -1248,22 +1368,32 @@
         _todayKey: S._todayKey,
         quoteDay: S.quoteDay,
         quoteIndex: S.quoteIndex,
-        lastRead: S.lastRead,
+        positions: { ...S.positions },
         dayLog: pruneDayLog(S.dayLog),
-        onboarded
+        onboarded: S.onboarded
       };
     }
     function applySnapshot(data) {
       if (!data || typeof data !== "object") return;
-      S.lastRead = null;
-      S.sutra = Math.max(0, Math.min(SUTRA_DATABASE.length - 1, Math.round(asNum(data.sutra, S.sutra))));
-      S.chapter = data.corpusVersion === CORPUS_VERSION ? Math.max(0, Math.min((SUTRA_DATABASE[S.sutra].chapters?.length || 1) - 1, Math.round(asNum(data.chapter, 0)))) : 0;
+      S.sutra = Math.max(0, SUTRA_DATABASE.findIndex(s => s.id === savedBookId(data)));
+      S.positions = {};
+      for (const book of SUTRA_DATABASE) {
+        const legacy = savedBookId(data.lastRead) === book.id ? data.lastRead.verse : undefined;
+        const index = data.positions?.[book.id] ?? legacy;
+        if (Number.isInteger(index) && index >= 0 && index < book.verseCount) S.positions[book.id] = index;
+      }
+      const book = currentBook();
+      S.chapter = chapterForVerse(book, S.positions[book.id]);
+      if (S.positions[book.id] == null && Number.isInteger(data.chapter) && book.chapters[data.chapter]) {
+        S.chapter = data.chapter;
+        if (S.chapter > 0) S.positions[book.id] = book.chapters[S.chapter].start;
+      }
       S.sessionCount = Math.max(0, asNum(data.sessionCount, S.sessionCount));
       S.todayCount = Math.max(0, asNum(data.todayCount, S.todayCount));
       S.totalCount = Math.max(0, asNum(data.totalCount, S.totalCount));
       S.targetGoal = asNum(data.targetGoal, S.targetGoal);
-      S.fontSize = asNum(data.fontSize, S.fontSize);
-      S.speechRate = asNum(data.speechRate, S.speechRate);
+      if ([0, 1, 2, 3].includes(data.fontSize)) S.fontSize = data.fontSize;
+      if ([0.7, 0.85, 1, 1.2].includes(data.speechRate)) S.speechRate = data.speechRate;
       S.showPinyin = asBool(data.showPinyin, S.showPinyin);
       S.showMeaning = asBool(data.showMeaning, S.showMeaning);
       S.soundOn = asBool(data.soundOn, S.soundOn);
@@ -1281,19 +1411,14 @@
       S._todayKey = asStr(data._todayKey, S._todayKey);
       S.quoteDay = asStr(data.quoteDay, S.quoteDay);
       S.quoteIndex = asNum(data.quoteIndex, S.quoteIndex);
-      if (data.corpusVersion === CORPUS_VERSION && data.lastRead && typeof data.lastRead === "object") {
-        S.lastRead = {
-          sutra: Math.max(0, Math.min(SUTRA_DATABASE.length - 1, Math.round(asNum(data.lastRead.sutra, 0)))),
-          verse: Math.max(0, asNum(data.lastRead.verse, 0))
-        };
-        const lastSutra = SUTRA_DATABASE[S.lastRead.sutra];
-        if (lastSutra) {
-          S.lastRead.verse = Math.max(0, Math.min(lastSutra.verses.length - 1, S.lastRead.verse));
-        }
+      S.dayLog = {};
+      for (const [day, entry] of Object.entries(pruneDayLog(data.dayLog))) {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) continue;
+        const count = Math.max(0, asNum(entry?.count, asNum(entry, 0)));
+        S.dayLog[day] = { count, sutraId: savedBookId(entry) };
       }
-      if (data.dayLog && typeof data.dayLog === "object") S.dayLog = pruneDayLog(data.dayLog);
       S.savedAt = asNum(data.savedAt, S.savedAt);
-      if (data.onboarded) localStorage.setItem("lingtai_onboarded", "1");
+      if (data.onboarded) S.onboarded = true;
       if (![7, 21, 49, 108].includes(S.targetGoal)) S.targetGoal = 21;
     }
     function snapshotScore(data) {
@@ -1312,7 +1437,7 @@
     }
     function rememberToday() {
       S.dayLog = S.dayLog || {};
-      S.dayLog[todayStr()] = { count: S.todayCount, sutra: S.sutra };
+      S.dayLog[todayStr()] = { count: S.todayCount, sutraId: currentBook().id };
       S.dayLog = pruneDayLog(S.dayLog);
     }
     function askPersist() {
@@ -1322,10 +1447,11 @@
     }
     function load() {
       try {
+        S.onboarded = localStorage.getItem("lingtai_onboarded") === "1";
         const raw = localStorage.getItem(STORE_KEY);
         if (raw) applySnapshot(JSON.parse(raw));
-        rolloverToday();
       } catch (e) {}
+      rolloverToday();
     }
     function save() {
       const data = snapshot();
@@ -1343,20 +1469,15 @@
     }
     function hydrateIdb() {
       return idbGet().then((remote) => {
-        if (!remote) {
-          idbPut(snapshot()).catch(() => {});
-          return;
-        }
-        const localRaw = localStorage.getItem(STORE_KEY);
-        let local = null;
-        try { local = localRaw ? JSON.parse(localRaw) : null; } catch (e) {}
-        if (snapshotScore(remote) > snapshotScore(local)) {
+        if (remote && snapshotScore(remote) > snapshotScore(S)) {
+          stopSpeech();
           applySnapshot(remote);
           rolloverToday();
-          try { localStorage.setItem(STORE_KEY, JSON.stringify(snapshot())); } catch (e) {}
+          if (S.onboarded) $("welcome").classList.remove("is-on");
           renderAll();
-        } else {
-          idbPut(snapshot()).catch(() => {});
+          save();
+        } else if (!remote || remote.v !== 2 || S.savedAt > remote.savedAt) {
+          save();
         }
       }).catch(() => {});
     }
@@ -1389,7 +1510,9 @@
       reader.onload = () => {
         try {
           const data = JSON.parse(String(reader.result || ""));
-          if (!data || typeof data !== "object") throw new Error("bad");
+          if (![1, 2].includes(data?.v) || !Number.isFinite(data.totalCount) ||
+              !SUTRA_DATABASE.some(s => s.id === savedBookId(data))) throw new Error("bad");
+          stopSpeech();
           applySnapshot(data);
           rolloverToday();
           save();
@@ -1480,6 +1603,7 @@
     }
 
     function showView(name) {
+      const enteringReader = name === "read" && S.view !== "read";
       S.view = name;
       document.querySelectorAll(".view").forEach((v) => {
         const on = v.id === "view-" + name;
@@ -1489,6 +1613,8 @@
       document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("is-on", t.dataset.view === name));
       history.replaceState({ view: name }, "", "#" + name);
       if (name !== "read") stopSpeech();
+      if (enteringReader) renderSutra();
+      if (name === "home") homeCopy();
       haptic(8);
     }
 
@@ -1502,13 +1628,15 @@
       return clean.slice(0, Math.min(limit, clean.length));
     }
     function sutraMinutes(s) {
-      const chars = s.verses.reduce((n, v) => n + v.text.length, 0);
-      return Math.max(1, Math.round(chars / 90));
+      // Xiaoxiao MP3s use 48 kbit/s; the player adds a half-second pause per paragraph.
+      const seconds = s.audioBytes / 6000 / recitationRate() + (s.verseCount - 1) * 0.5;
+      return Math.max(1, Math.round((seconds || s.verseCount * 20) / 60));
     }
     function quotePool() {
       const s = SUTRA_DATABASE[S.sutra];
-      const fromSutra = s.verses.slice(0, 3).map((v) => ({
-        text: verseHook(v.text, 22),
+      const samples = s.preview || s.verses.slice(0, 3).map(v => v.text);
+      const fromSutra = samples.map((text) => ({
+        text: verseHook(text, 22),
         source: `《${s.shortTitle}》`
       }));
       return DAY_QUOTES.concat(fromSutra);
@@ -1524,7 +1652,6 @@
       if (S.quoteDay !== day) {
         S.quoteDay = day;
         S.quoteIndex = dayHash(day) % pool.length;
-        save();
       }
       if (!Number.isInteger(S.quoteIndex) || S.quoteIndex < 0) S.quoteIndex = 0;
       S.quoteIndex = S.quoteIndex % pool.length;
@@ -1547,22 +1674,33 @@
       haptic(8);
     }
     function markLastRead(i) {
-      S.lastRead = { sutra: S.sutra, verse: i };
+      if (S.positions[currentBook().id] === i) return;
+      S.positions[currentBook().id] = i;
       save();
     }
-    function openRead() {
-      const last = S.lastRead;
-      if (last && last.sutra === S.sutra) {
-        S.chapter = chapterForVerse(SUTRA_DATABASE[S.sutra], last.verse);
-        renderSutra();
+    function trackReading(list) {
+      // Only react to manual scrolling. Layout changes and audio highlighting scroll too.
+      let manual = false;
+      let timer;
+      const begin = () => { manual = true; };
+      for (const type of ["wheel", "touchmove", "pointerdown", "keydown"]) {
+        list.addEventListener(type, begin, { passive: true });
       }
-      showView("read");
-      if (!last || last.sutra !== S.sutra) return;
-      requestAnimationFrame(() => {
-        const el = $("verse-" + last.verse);
-        if (el) el.scrollIntoView({ block: "center", behavior: "auto" });
-      });
+      list.addEventListener("scroll", () => {
+        if (!manual || S.view !== "read" || S.readingIndex >= 0) return;
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          if (!manual || S.view !== "read" || S.readingIndex >= 0) return;
+          const rect = list.getBoundingClientRect();
+          const row = document.elementFromPoint(rect.left + rect.width / 2, rect.top + 28)?.closest(".verse");
+          if (row) markLastRead(Number(row.dataset.i));
+          else if (list.scrollTop < 8) markLastRead(currentBook().chapters[S.chapter].start);
+        }, 200);
+      }, { passive: true });
+      return () => { manual = false; clearTimeout(timer); };
     }
+    const resetScrollTracking = trackReading($("verse-list"));
+    function openRead() { showView("read"); }
 
     function homeCopy() {
       const sutra = SUTRA_DATABASE[S.sutra];
@@ -1571,16 +1709,10 @@
       $("lesson-title").textContent = sutra.shortTitle;
       $("lesson-streak").textContent = `连续 ${S.streak.current} 天`;
       $("lesson-meta").textContent = `今日 ${S.todayCount} 遍 · 发愿 ${S.targetGoal} · 约 ${sutraMinutes(sutra)} 分`;
-      const last = S.lastRead;
-      if (last && SUTRA_DATABASE[last.sutra] && SUTRA_DATABASE[last.sutra].verses[last.verse]) {
-        const lastSutra = SUTRA_DATABASE[last.sutra];
-        const hook = verseHook(lastSutra.verses[last.verse].text);
-        $("lesson-hook").textContent = last.sutra === S.sutra
-          ? `上次读到「${hook}」`
-          : `上次《${lastSutra.shortTitle}》「${hook}」`;
-      } else {
-        $("lesson-hook").textContent = "尚未开诵 · 点此开始";
-      }
+      const last = S.positions[sutra.id];
+      const text = sutra.verses?.[last]?.text;
+      $("lesson-hook").textContent = last == null ? "尚未开诵 · 点此开始"
+        : text ? `上次读到「${verseHook(text)}」` : `上次读到第 ${last + 1} 段`;
       renderQuote();
       if (doneToday()) {
         $("btn-next").textContent = `再诵《${sutra.shortTitle}》`;
@@ -1594,10 +1726,38 @@
       }
     }
 
+    function chooseBook(index) {
+      stopSpeech();
+      S.sutra = index;
+      const s = currentBook();
+      S.chapter = chapterForVerse(s, S.positions[s.id]);
+      save();
+      if (S.view === "read") renderSutra();
+      else openRead();
+    }
+    function openLibrary() {
+      $("library-list").innerHTML = SUTRA_DATABASE.map((s, i) => {
+        const last = S.positions[s.id];
+        const label = last != null ? `读到第 ${last + 1} 段` : `约 ${sutraMinutes(s)} 分`;
+        return `<button class="library-item" type="button" data-i="${i}" aria-current="${i === S.sutra}">
+          <span><strong>${escapeText(s.shortTitle)}</strong><small>${escapeText(s.title)} · ${escapeText(s.translator)}</small></span>
+          <em>${label}</em></button>`;
+      }).join("");
+      $("library").showModal();
+      $("library").scrollTop = 0;
+    }
     function renderPills() {
-      $("sutra-pills").innerHTML = SUTRA_DATABASE.map((s, i) =>
-        `<button class="pill${i === S.sutra ? " is-on" : ""}" data-i="${i}" type="button">${s.shortTitle}</button>`
-      ).join("");
+      const pills = $("sutra-pills");
+      if (!pills.children.length) {
+        pills.innerHTML = SUTRA_DATABASE.map((s, i) =>
+          `<button class="pill" data-i="${i}" type="button">${escapeText(s.shortTitle)}</button>`
+        ).join("");
+      }
+      Array.from(pills.children).forEach((btn, i) => {
+        btn.classList.toggle("is-on", i === S.sutra);
+        btn.setAttribute("aria-pressed", String(i === S.sutra));
+      });
+      pills.children[S.sutra].scrollIntoView({ block: "nearest", inline: "nearest" });
     }
     function rubyVerse(v) {
       const sounds = v.pinyin.split(" ");
@@ -1611,40 +1771,72 @@
       return Math.max(0, (s.chapters || []).findIndex((ch) => i >= ch.start && i < ch.end));
     }
     function selectChapter(index) {
-      const s = SUTRA_DATABASE[S.sutra];
+      const s = currentBook();
       stopSpeech();
       S.chapter = Math.max(0, Math.min(s.chapters.length - 1, index));
+      markLastRead(s.chapters[S.chapter].start);
       renderSutra();
-      $("verse-list").scrollTop = 0;
-      save();
+    }
+
+    function loadVerses(s) {
+      if (s.loading) return;
+      const script = document.createElement("script");
+      script.src = `data/${s.id}.js?v=${CORPUS_VERSION}`;
+      s.loading = true;
+      script.onload = script.onerror = () => {
+        script.remove();
+        s.loading = false;
+        if (currentBook() !== s || S.view !== "read") return;
+        if (s.verses) renderSutra();
+        else {
+          $("verse-list").innerHTML = '<button class="btn-ghost" type="button">加载未完成，点此重试</button>';
+          $("verse-list").firstChild.onclick = () => renderSutra();
+        }
+      };
+      document.head.append(script);
     }
     function renderSutra() {
-      const s = SUTRA_DATABASE[S.sutra];
-      const chapters = s.chapters || [{title:"全文",start:0,end:s.verses.length}];
-      S.chapter = Math.max(0, Math.min(S.chapter || 0, chapters.length - 1));
+      if (S.view !== "read") return;
+      const s = currentBook();
+      const chapters = s.chapters;
       const ch = chapters[S.chapter];
+      resetScrollTracking();
+      const list = $("verse-list");
       $("sutra-title").textContent = s.shortTitle;
       $("sutra-sub").innerHTML = `${s.translator} · ${s.category} · <a href="${s.source}" target="_blank" rel="noopener noreferrer">${escapeText(s.sourceLabel || 'CBETA ' + s.sourceCode)}</a>`;
+      renderPills();
+      $("btn-play").disabled = $("btn-finish").disabled = !s.verses;
       $("chapter-nav").hidden = chapters.length <= 1;
+      const unit = s.chapterUnit || "品";
+      $("chapter-prev").textContent = "上一" + unit;
+      $("chapter-next").textContent = "下一" + unit;
       $("chapter-select").innerHTML = chapters.map((c, i) => `<option value="${i}"${i === S.chapter ? " selected" : ""}>${escapeText(c.title)}</option>`).join("");
       $("chapter-prev").disabled = S.chapter === 0;
       $("chapter-next").disabled = S.chapter === chapters.length - 1;
-      const list = $("verse-list");
+      if (!s.verses) {
+        list.textContent = "正在载入经文…";
+        loadVerses(s);
+        return;
+      }
       list.className = "verse-list fs-" + S.fontSize;
-      const intro = S.showMeaning && s.introduction ? `<details class="study-intro"><summary>读懂《${escapeText(s.shortTitle)}》</summary><p>${escapeText(s.introduction)}</p><a class="study-source" href="${s.source}" target="_blank" rel="noopener noreferrer">对照经文底本</a></details>` : "";
+      if ($("sheet-settings").classList.contains("is-on")) refreshDownload();
+      const intro = S.showMeaning && s.introduction ? `<details class="study-intro"><summary>读懂《${escapeText(s.title)}》</summary><p>${escapeText(s.introduction)}</p><a class="study-source" href="${s.source}" target="_blank" rel="noopener noreferrer">对照经文底本</a></details>` : "";
       const guide = S.showMeaning && ch.summary ? `<section class="study-intro"><h2>${escapeText(ch.title)} · 导读</h2><p>${escapeText(ch.summary)}</p></section>` : "";
       list.innerHTML = intro + s.verses.slice(ch.start, ch.end).map((v, offset) => {
         const i = ch.start + offset;
         const terms = (v.terms || []).map((t) => `${escapeText(t.term)}：${escapeText(t.explanation)}`).join("<br>");
         return `
-        <article class="verse" id="verse-${i}" data-i="${i}">
-          <div class="verse-text${S.showPinyin ? " with-pinyin" : ""}">${S.showPinyin ? rubyVerse(v) : v.text}</div>
+        <article class="verse${i === S.readingIndex ? " is-on" : ""}" id="verse-${i}" data-i="${i}">
+          <div class="verse-text${S.showPinyin ? " with-pinyin" : ""}" tabindex="0" role="button" aria-label="朗读第 ${i+1} 段，${escapeText(v.text)}">${S.showPinyin ? rubyVerse(v) : escapeText(v.text)}</div>
           ${S.showMeaning && v.meaning ? `<div class="verse-meaning"><span class="note-label">${v.noteKind === "context" ? "段落提示" : "白话注释"}</span><p>${escapeText(v.meaning)}</p>${terms ? `<p class="note-terms">${terms}</p>` : ""}</div>` : ""}
         </article>`;
       }).join("") + guide + (S.showMeaning && s.studySources?.length ? `<div class="study-intro">注释为依据原文与参考资料整理的导读。<br>${s.studySources.map((ref) => `<a class="study-source" href="${ref.url}" target="_blank" rel="noopener noreferrer">${escapeText(ref.title)}</a>`).join(" · ")}</div>` : "");
-      renderPills();
-      prefetchVerse(s.id, ch.start);
-      prefetchVerse(s.id, ch.start + 1);
+      list.scrollTop = 0;
+      const position = S.readingIndex >= 0 ? S.readingIndex : S.positions[s.id];
+      if (position > ch.start && position < ch.end) {
+        const element = $("verse-" + position);
+        list.scrollTop = element.getBoundingClientRect().top - list.getBoundingClientRect().top;
+      }
     }
     function renderMuyu() {
       $("count-session").innerHTML = `${S.sessionCount}<em>遍</em>`;
@@ -1677,6 +1869,8 @@
     function renderToggles() {
       $("tog-pinyin").classList.toggle("is-on", S.showPinyin);
       $("tog-meaning").classList.toggle("is-on", S.showMeaning);
+      $("tog-pinyin").setAttribute("aria-pressed", String(S.showPinyin));
+      $("tog-meaning").setAttribute("aria-pressed", String(S.showMeaning));
       document.querySelectorAll("#seg-rate button").forEach((b) => b.classList.toggle("is-on", Number(b.dataset.rate) === S.speechRate));
       document.querySelectorAll("#seg-font button").forEach((b) => b.classList.toggle("is-on", Number(b.dataset.fs) === S.fontSize));
     }
@@ -1715,37 +1909,105 @@
       haptic([12, 40, 18]);
     }
 
+    const downloads = new Map();
+    const audioCache = s => "recitation-" + s.id;
+    const trackURLs = s => [...new Set(s.verses.map(v => new URL(v.audio, document.baseURI).href))];
+    async function refreshDownload() {
+      const s = currentBook();
+      const row = $("download-row");
+      row.style.display = "none";
+      if (!$("sheet-settings").classList.contains("is-on") || !s.verses ||
+          !navigator.serviceWorker?.controller || !window.caches) return;
+      try {
+        const cache = await caches.open(audioCache(s));
+        const keys = new Set((await cache.keys()).map(r => r.url));
+        if (s !== currentBook()) return;
+        const tracks = trackURLs(s);
+        const count = tracks.filter(url => keys.has(url)).length;
+        const done = count === tracks.length;
+        const size = (s.downloadBytes / 1048576).toFixed(1);
+        const button = $("btn-download");
+        $("download-title").textContent = "本篇离线朗读";
+        $("remove-download").hidden = count === 0 || downloads.has(s.id);
+        button.disabled = done;
+        button.textContent = downloads.has(s.id) ? `取消 · ${count}/${tracks.length}`
+          : done ? `已保存 · ${size} MB` : count ? `继续 · ${count}/${tracks.length}` : `保存 · ${size} MB`;
+        row.style.display = "";
+      } catch (err) { row.style.display = "none"; }
+    }
+    async function toggleDownload() {
+      const s = currentBook();
+      const active = downloads.get(s.id);
+      if (active) { active.abort(); return; }
+      const controller = new AbortController();
+      downloads.set(s.id, controller);
+      const button = $("btn-download");
+      $("remove-download").hidden = true;
+      button.textContent = "取消保存";
+      try {
+        const cache = await caches.open(audioCache(s));
+        const saved = new Set((await cache.keys()).map(r => r.url));
+        const tracks = trackURLs(s);
+        const pending = tracks.filter(url => !saved.has(url));
+        let count = tracks.length - pending.length;
+        async function worker() {
+          while (pending.length && !controller.signal.aborted) {
+            const url = pending.shift();
+            const response = await fetch(url, { signal: controller.signal });
+            if (response.status !== 200 || !response.headers.get("Content-Type")?.startsWith("audio/")) {
+              throw new Error("Audio unavailable");
+            }
+            await cache.put(url, response);
+            count++;
+            if (s === currentBook()) button.textContent = `取消 · ${count}/${tracks.length}`;
+          }
+        }
+        await Promise.all([worker(), worker(), worker()]);
+        if (!controller.signal.aborted) toast(`《${s.shortTitle}》已可离线朗读`);
+      } catch (err) {
+        if (!controller.signal.aborted) toast("保存中断，请检查网络和剩余空间后继续");
+        controller.abort();
+      } finally {
+        downloads.delete(s.id);
+        refreshDownload();
+      }
+    }
     function verseAudioUrl(sutraId, i) {
       return SUTRA_DATABASE.find((s) => s.id === sutraId)?.verses[i]?.audio;
     }
     function prefetchVerse(sutraId, i) {
-      if (i < 0) return;
+      if (i < 0 || navigator.connection?.saveData) return;
       const s = SUTRA_DATABASE.find((item) => item.id === sutraId);
       if (!s || i >= s.verses.length) return;
       const url = verseAudioUrl(sutraId, i);
-      if (prefetched.has(url)) return;
+      if (!url || prefetched.has(url)) return;
       prefetched.add(url);
       const a = new Audio();
       a.preload = "auto";
+      a.onerror = () => prefetched.delete(url);
       a.src = url;
     }
     function recitationRate() {
       return S.speechRate / 0.85;
     }
     function highlight(i) {
+      resetScrollTracking();
       const chapter = chapterForVerse(SUTRA_DATABASE[S.sutra], i);
       if (chapter !== S.chapter) { S.chapter = chapter; renderSutra(); }
-      document.querySelectorAll(".verse").forEach((el) => el.classList.remove("is-on"));
+      document.querySelector(".verse.is-on")?.classList.remove("is-on");
       const el = $("verse-" + i);
       if (el) {
         el.classList.add("is-on");
-        el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        const motion = matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth";
+        el.scrollIntoView({ behavior: motion, block: "nearest" });
       }
     }
     function stopSpeech() {
       speakGen += 1;
       S.isReadingAll = false;
       S.isLooping = false;
+      S.paused = false;
+      S.nextStep = null;
       $("btn-play").textContent = "顺序朗读";
       $("btn-finish").textContent = "循环播放";
       reciter.onended = null;
@@ -1754,39 +2016,12 @@
       reciter.pause();
       reciter.removeAttribute("src");
       try { reciter.load(); } catch (e) {}
-      if (utterance) { synth.cancel(); utterance = null; }
       S.readingIndex = -1;
-      document.querySelectorAll(".verse").forEach((el) => el.classList.remove("is-on"));
-    }
-    function speakTTS(text, onend) {
-      if (!("speechSynthesis" in window)) { toast("此浏览器暂不支持朗读"); onend && onend(); return; }
-      const gen = speakGen;
-      const parts = String(text).replace(/[“”（）《》]/g, "").split(/(?<=[，。！？；、：])/).map((s) => s.trim()).filter(Boolean);
-      let i = 0;
-      const next = () => {
-        if (gen !== speakGen) return;
-        if (i >= parts.length) { utterance = null; onend && onend(); return; }
-        const chunk = parts[i++];
-        const u = new SpeechSynthesisUtterance(chunk);
-        u.lang = "zh-CN";
-        u.rate = S.speechRate;
-        u.pitch = 0.95;
-        u.onend = () => {
-          if (gen !== speakGen) return;
-          const mark = chunk.slice(-1);
-          const wait = "。！？".includes(mark) ? 320 : mark === "；" ? 200 : 140;
-          setTimeout(next, wait);
-        };
-        u.onerror = () => { if (gen === speakGen) { utterance = null; onend && onend(); } };
-        utterance = u;
-        synth.speak(u);
-      };
-      next();
+      document.querySelector(".verse.is-on")?.classList.remove("is-on");
     }
     function speak(text, onend, meta) {
       const gen = speakGen;
       const done = () => { if (gen === speakGen) onend && onend(); };
-      if (!meta) { speakTTS(text, done); return; }
       reciter.onended = null;
       reciter.onerror = null;
       reciter.pause();
@@ -1819,7 +2054,6 @@
       S.readingIndex = i;
       markLastRead(i);
       highlight(i);
-      prefetchVerse(s.id, i + 1);
       speak(s.verses[i].text, () => {
         const el = $("verse-" + i);
         if (el) el.classList.remove("is-on");
@@ -1827,54 +2061,64 @@
       }, { id: s.id, i });
     }
     function playAll() {
-      if (S.isReadingAll) { stopSpeech(); return; }
-      const start = S.readingIndex >= 0 ? S.readingIndex : (SUTRA_DATABASE[S.sutra].chapters?.[S.chapter]?.start || 0);
+      if (S.isReadingAll) togglePause();
+      else startSequence(false);
+    }
+    function loopAll() {
+      if (S.isLooping) togglePause();
+      else startSequence(true);
+    }
+    function togglePause() {
+      S.paused = !S.paused;
+      $("btn-play").textContent = S.paused ? "继续朗读" : "暂停";
+      if (S.isLooping) $("btn-finish").textContent = S.paused ? "继续循环" : "暂停循环";
+      if (S.paused) reciter.pause();
+      else if (S.nextStep) S.nextStep();
+      else {
+        const gen = speakGen;
+        reciter.play().catch(err => {
+          if (gen === speakGen && err.name !== "AbortError") reciter.onerror?.();
+        });
+      }
+    }
+    function startSequence(loop) {
+      const s = SUTRA_DATABASE[S.sutra];
+      const start = loop ? 0 : S.readingIndex >= 0 ? S.readingIndex
+        : S.positions?.[s.id] ?? s.chapters?.[S.chapter]?.start ?? 0;
       stopSpeech();
       S.isReadingAll = true;
+      S.isLooping = loop;
+      S.paused = false;
       $("btn-play").textContent = "暂停";
-      const s = SUTRA_DATABASE[S.sutra];
+      if (loop) $("btn-finish").textContent = "暂停循环";
       const gen = speakGen;
       const next = (idx) => {
-        if (!S.isReadingAll || gen !== speakGen) return;
+        if (gen !== speakGen || !S.isReadingAll) return;
         if (idx >= s.verses.length) {
+          if (loop) { next(0); return; }
           stopSpeech();
+          S.chapter = 0;
+          delete S.positions[s.id];
           recordRecitation(false);
           return;
         }
         S.readingIndex = idx;
-        markLastRead(idx);
         highlight(idx);
+        markLastRead(idx);
         prefetchVerse(s.id, idx + 1);
         speak(s.verses[idx].text, () => {
-          if (S.isReadingAll && gen === speakGen) setTimeout(() => next(idx + 1), 500);
+          if (gen !== speakGen) return;
+          // A pause between tracks must neither restart the old one nor skip the next.
+          const step = () => {
+            if (gen !== speakGen || S.paused || S.nextStep !== step) return;
+            S.nextStep = null;
+            next(idx + 1);
+          };
+          S.nextStep = step;
+          setTimeout(step, loop && idx + 1 === s.verses.length ? 1200 : 500);
         }, { id: s.id, i: idx });
       };
       next(start);
-    }
-    function loopAll() {
-      if (S.isLooping) { stopSpeech(); return; }
-      stopSpeech();
-      S.isReadingAll = true;
-      S.isLooping = true;
-      $("btn-play").textContent = "暂停";
-      $("btn-finish").textContent = "暂停循环";
-      const s = SUTRA_DATABASE[S.sutra];
-      const gen = speakGen;
-      const next = (idx) => {
-        if (!S.isLooping || gen !== speakGen) return;
-        if (idx >= s.verses.length) {
-          setTimeout(() => next(0), 700);
-          return;
-        }
-        S.readingIndex = idx;
-        markLastRead(idx);
-        highlight(idx);
-        prefetchVerse(s.id, idx + 1);
-        speak(s.verses[idx].text, () => {
-          if (S.isLooping && gen === speakGen) setTimeout(() => next(idx + 1), 500);
-        }, { id: s.id, i: idx });
-      };
-      next(0);
     }
 
     function hitMuyu() {
@@ -1902,24 +2146,51 @@
       $("btn-next").addEventListener("click", openRead);
       $("btn-lesson").addEventListener("click", openRead);
       $("btn-home-ip").addEventListener("click", cycleQuote);
-      $("sutra-pills").addEventListener("click", (e) => {
-        const btn = e.target.closest("[data-i]");
-        if (!btn) return;
-        stopSpeech();
-        S.sutra = Number(btn.dataset.i);
-        S.chapter = 0;
-        save();
-        renderSutra();
-        homeCopy();
+      $("quick-reads").insertAdjacentHTML("afterbegin", SUTRA_DATABASE.slice(0, 2).map((s, i) =>
+        `<button class="pill" data-i="${i}" type="button">${escapeText(s.shortTitle)}</button>`).join(""));
+      for (const id of ["sutra-pills", "quick-reads", "library-list"]) {
+        $(id).addEventListener("click", (e) => {
+          const btn = e.target.closest("button[data-i]");
+          if (!btn) return;
+          if ($("library").open) $("library").close();
+          chooseBook(Number(btn.dataset.i));
+        });
+      }
+      $("btn-library").addEventListener("click", openLibrary);
+      $("home-library").addEventListener("click", openLibrary);
+      $("close-library").addEventListener("click", () => $("library").close());
+      $("verse-list").addEventListener("keydown", e => {
+        if (e.target.matches(".verse-text") && ["Enter", " "].includes(e.key)) {
+          e.preventDefault();
+          e.target.click();
+        }
       });
       $("verse-list").addEventListener("click", (e) => {
-        if (e.target.closest(".verse-meaning, a, summary, details")) return;
+        if (e.target.closest(".verse-meaning, a, summary, details") || !window.getSelection().isCollapsed) return;
         const verse = e.target.closest(".verse");
         if (verse) playOne(Number(verse.dataset.i));
       });
       $("btn-play").addEventListener("click", playAll);
       $("btn-finish").addEventListener("click", loopAll);
-      $("btn-read-settings").addEventListener("click", () => openSheet("sheet-settings"));
+      $("btn-read-settings").addEventListener("click", () => {
+        openSheet("sheet-settings");
+        refreshDownload();
+      });
+      $("btn-download").addEventListener("click", toggleDownload);
+      $("remove-download").addEventListener("click", async () => {
+        const s = currentBook();
+        if (downloads.has(s.id)) return;
+        try {
+          await caches.delete(audioCache(s));
+          toast(`已移除《${s.shortTitle}》离线音频`);
+          refreshDownload();
+        } catch (err) { toast("未能移除，请稍后重试"); }
+      });
+      $("read-start").addEventListener("click", () => {
+        closeSheet("sheet-settings");
+        selectChapter(0);
+      });
+      $("close-settings").addEventListener("click", () => closeSheet("sheet-settings"));
       $("chapter-select").addEventListener("change", (e) => selectChapter(Number(e.target.value)));
       $("chapter-prev").addEventListener("click", () => selectChapter(S.chapter - 1));
       $("chapter-next").addEventListener("click", () => selectChapter(S.chapter + 1));
@@ -1933,7 +2204,7 @@
       });
       $("btn-ring").addEventListener("click", () => { audio.bell(); toast("磬声清心"); });
       $("btn-welcome").addEventListener("click", () => {
-        localStorage.setItem("lingtai_onboarded", "1");
+        S.onboarded = true;
         save();
         $("welcome").classList.remove("is-on");
         haptic(10);
@@ -1965,6 +2236,7 @@
         const b = e.target.closest("[data-rate]");
         if (!b) return;
         S.speechRate = Number(b.dataset.rate);
+        reciter.playbackRate = recitationRate();
         save();
         renderToggles();
       });
@@ -1977,7 +2249,8 @@
         renderToggles();
       });
       window.addEventListener("keydown", (e) => {
-        if (e.code === "Space" && S.view === "muyu" && e.target.tagName !== "INPUT") {
+        if (e.key === "Escape") document.querySelectorAll(".sheet.is-on").forEach(sheet => closeSheet(sheet.id));
+        if (e.code === "Space" && S.view === "muyu" && !e.target.closest("input, select, button")) {
           e.preventDefault();
           hitMuyu();
         }
@@ -1994,7 +2267,10 @@
       window.addEventListener("storage", (e) => {
         if (e.key !== STORE_KEY || !e.newValue) return;
         try {
-          applySnapshot(JSON.parse(e.newValue));
+          const data = JSON.parse(e.newValue);
+          if (data.savedAt < S.savedAt) return;
+          stopSpeech();
+          applySnapshot(data);
           rolloverToday();
           renderAll();
         } catch (err) {}
@@ -2009,16 +2285,16 @@
     hydrateIdb();
     askPersist();
     if (new URLSearchParams(location.search).has("qa")) {
-      localStorage.setItem("lingtai_onboarded", "1");
-      save();
+      S.onboarded = true;
     }
-    if (!localStorage.getItem("lingtai_onboarded")) $("welcome").classList.add("is-on");
+    if (!S.onboarded) $("welcome").classList.add("is-on");
     const hash = location.hash.replace("#", "");
     if (["home", "read", "muyu", "me"].includes(hash)) showView(hash);
 
-    if ("serviceWorker" in navigator) {
+    if ("serviceWorker" in navigator && location.protocol !== "file:") {
+      navigator.serviceWorker.addEventListener("controllerchange", refreshDownload);
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js?v=cbeta-eb3e0512e76b").catch(() => {});
+        navigator.serviceWorker.register("./sw.js?v=reader-163aba5e3a01").catch(() => {});
       });
     }
   </script>
