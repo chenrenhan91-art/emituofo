@@ -1,5 +1,5 @@
 const VERSION = "reader-163aba5e3a01";
-const CACHE = "lingtai-" + VERSION;
+const CACHE = "lingtai-" + VERSION + "-shell2";
 const ASSETS = [
   "/",
   ...["sutras", "ksitigarbha_sutra", "lotus_sutra"].map(book => "/data/" + book + ".js?v=" + VERSION),

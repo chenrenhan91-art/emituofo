@@ -27,6 +27,16 @@ async function check(browser) {
   assert.deepEqual((await titles('.library-item strong')).slice(0, 2), expected);
   assert.equal(await page.locator('.library-item').count(), 10);
   await click('#close-library');
+  await click('#quick-reads [data-i="0"]');
+  assert.equal(await page.textContent('.heart-heading h2'), '般若波罗蜜多心经');
+  assert.match(await page.textContent('.heart-heading small'), /玄奘译/);
+  const heart = (await titles('.verse-text')).join('');
+  assert.equal(heart.match(/\p{Script=Han}/gu).length, 260);
+  assert.match(heart, /^观自在菩萨.*菩提，莎婆诃」$/);
+  assert.equal(await page.locator('.verse .verse-meaning').count(), 0);
+  await click('summary:text("逐段白话注释")');
+  assert.equal(await page.locator('.verse-meaning:visible').count(), 7);
+  await click('[data-view="home"]');
   await click('#quick-reads [data-i="1"]');
   assert.deepEqual((await titles('#sutra-pills button')).slice(0, 2), expected);
   assert.equal(await page.textContent('#sutra-title'), '北斗经');

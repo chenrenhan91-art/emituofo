@@ -393,6 +393,11 @@
     }
     .verse.is-on { background: linear-gradient(90deg, rgba(196,163,106,0.08), transparent); margin: 0 -18px; padding-left: 20px; padding-right: 20px; border-left: 2px solid var(--gold); border-bottom-color: transparent; }
     .verse-text.with-pinyin { line-height: 2.7; }
+    .heart-heading { text-align: center; margin: 8px 0 14px; }
+    .heart-heading h2 { margin: 0 0 6px; font: 600 21px var(--font-serif); letter-spacing: .08em; }
+    .heart-heading small { color: var(--text-dim); font-size: 13px; }
+    .heart-full .verse { padding-block: 4px; border-bottom: 0; }
+    .heart-end { text-align: center; color: var(--gold-deep); font: 15px var(--font-serif); margin: 20px 0; }
     #sutra-sub a { color: var(--gold-deep); text-underline-offset: 3px; }
     .verse-text ruby { ruby-align: center; ruby-overhang: none; padding-inline: .07em; }
     .verse-text rt { font-family: var(--font-ui); font-weight: 400; font-size: max(10px, .52em); letter-spacing: 0; color: var(--gold); }
@@ -1818,19 +1823,28 @@
         loadVerses(s);
         return;
       }
-      list.className = "verse-list fs-" + S.fontSize;
+      const heart = s.id === "heart_sutra";
+      list.className = "verse-list fs-" + S.fontSize + (heart ? " heart-full" : "");
       if ($("sheet-settings").classList.contains("is-on")) refreshDownload();
       const intro = S.showMeaning && s.introduction ? `<details class="study-intro"><summary>读懂《${escapeText(s.title)}》</summary><p>${escapeText(s.introduction)}</p><a class="study-source" href="${s.source}" target="_blank" rel="noopener noreferrer">对照经文底本</a></details>` : "";
       const guide = S.showMeaning && ch.summary ? `<section class="study-intro"><h2>${escapeText(ch.title)} · 导读</h2><p>${escapeText(ch.summary)}</p></section>` : "";
-      list.innerHTML = intro + s.verses.slice(ch.start, ch.end).map((v, offset) => {
+      const heading = heart ? `<header class="heart-heading"><h2>${escapeText(s.title)}</h2><small>唐三藏法师玄奘译 · 全文 260 字</small></header>` : intro;
+      const notes = [];
+      const verses = s.verses.slice(ch.start, ch.end).map((v, offset) => {
         const i = ch.start + offset;
         const terms = (v.terms || []).map((t) => `${escapeText(t.term)}：${escapeText(t.explanation)}`).join("<br>");
+        const label = heart ? `第 ${i + 1} 段 · ${escapeText(verseHook(v.text, 10))}` : v.noteKind === "context" ? "段落提示" : "白话注释";
+        const note = S.showMeaning && v.meaning ? `<div class="verse-meaning"><span class="note-label">${label}</span><p>${escapeText(v.meaning)}</p>${terms ? `<p class="note-terms">${terms}</p>` : ""}</div>` : "";
+        if (heart && note) notes.push(note);
         return `
         <article class="verse${i === S.readingIndex ? " is-on" : ""}" id="verse-${i}" data-i="${i}">
           <div class="verse-text${S.showPinyin ? " with-pinyin" : ""}" tabindex="0" role="button" aria-label="朗读第 ${i+1} 段，${escapeText(v.text)}">${S.showPinyin ? rubyVerse(v) : escapeText(v.text)}</div>
-          ${S.showMeaning && v.meaning ? `<div class="verse-meaning"><span class="note-label">${v.noteKind === "context" ? "段落提示" : "白话注释"}</span><p>${escapeText(v.meaning)}</p>${terms ? `<p class="note-terms">${terms}</p>` : ""}</div>` : ""}
+          ${heart ? "" : note}
         </article>`;
-      }).join("") + guide + (S.showMeaning && s.studySources?.length ? `<div class="study-intro">注释为依据原文与参考资料整理的导读。<br>${s.studySources.map((ref) => `<a class="study-source" href="${ref.url}" target="_blank" rel="noopener noreferrer">${escapeText(ref.title)}</a>`).join(" · ")}</div>` : "");
+      }).join("");
+      const ending = heart ? `<footer class="heart-end">${escapeText(s.title)}</footer>${intro}` : "";
+      const commentary = notes.length ? `<details class="study-intro"><summary>逐段白话注释</summary>${notes.join("")}</details>` : "";
+      list.innerHTML = heading + verses + ending + commentary + guide + (S.showMeaning && s.studySources?.length ? `<div class="study-intro">注释为依据原文与参考资料整理的导读。<br>${s.studySources.map((ref) => `<a class="study-source" href="${ref.url}" target="_blank" rel="noopener noreferrer">${escapeText(ref.title)}</a>`).join(" · ")}</div>` : "");
       list.scrollTop = 0;
       const position = S.readingIndex >= 0 ? S.readingIndex : S.positions[s.id];
       if (position > ch.start && position < ch.end) {
